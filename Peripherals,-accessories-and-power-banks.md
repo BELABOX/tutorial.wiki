@@ -1,0 +1,25 @@
+This is a list of devices which have been successfully used to build BELABOX-based streaming setups. Note that this is not a curated list and  an entry here doesn't guarantee that a product will necessarily be suitable for your needs.
+
+Power banks
+-----------
+
+| Power bank | Notes | Tested by |
+|------------|-------|-----------|
+| Mophie 3XL | Use the USB-A port for powering the Jetson, no the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
+| Miady 30W PD Portable Charger 26800mAh | | rationalirl |
+
+
+Power cables for the Jetson Nano
+--------------------------------
+
+| Power cable | Connector types | Notes | Tested by |
+|-------------|-----------------|-------|-----------|
+| [iSOUL Micro USB Cable 15cm](https://www.amazon.co.uk/gp/product/B083R6NV7P/) | USB-A to micro USB | For Jetson Nano 4GB. Lowest voltage drop from the micro USB cables I've tested | rationalirl |
+
+
+Capture card
+------------
+
+| Capture card | Notes | Tested by |
+|--------------|-------|-----------|
+| Camlink 4K | The go-to capture card. Possibly the only relatively cheap capture card that does uncompressed video at the full framerate | rationalirl |
