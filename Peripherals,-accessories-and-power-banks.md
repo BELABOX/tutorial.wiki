@@ -17,9 +17,18 @@ Power cables for the Jetson Nano
 | [iSOUL Micro USB Cable 15cm](https://www.amazon.co.uk/gp/product/B083R6NV7P/) | USB-A to micro USB | For Jetson Nano 4GB. Lowest voltage drop from the micro USB cables I've tested | rationalirl |
 
 
-Capture card
-------------
+Capture cards
+-------------
 
 | Capture card | Notes | Tested by |
 |--------------|-------|-----------|
 | Camlink 4K | The go-to capture card. Possibly the only relatively cheap capture card that does uncompressed video at the full framerate | rationalirl |
+
+
+Modems
+------
+
+| Modems | Notes | Tested by |
+|--------|-------|-----------|
+| Huawei E3372-320 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | rationalirl |
+| Huawei E5576-320 | WiFi may be flaky if used at the same time as USB. Separately both WiFi and USB seem solid | rationalirl |
