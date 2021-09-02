@@ -35,3 +35,5 @@ Modems
 | Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
 | Inseego 8800L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | Replaisment |
 | Inseego M2100 | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | Replaisment |
+| Netgear Unite Explore AC815S | | PeloTom_ |
+| Netgear Nighthawk M1 | | PeloTom_ |
