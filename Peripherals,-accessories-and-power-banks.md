@@ -33,5 +33,5 @@ Modems
 | Huawei E3372-320 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | rationalirl |
 | Huawei E5576-320 | WiFi may be flaky if used at the same time as USB. Separately both WiFi and USB seem solid | rationalirl |
 | Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
-| Novatel 8800L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | Replaisment |
+| Inseego 8800L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | Replaisment |
 | Inseego M2100 | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | Replaisment |
