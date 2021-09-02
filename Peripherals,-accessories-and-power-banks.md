@@ -8,6 +8,7 @@ Power banks
 | Mophie 3XL | Use the USB-A port for powering the Jetson, no the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Anker Portable Charger 26800mAh | | ANHstradamus |
+| Baseus 65W 30,000 mAh USB-C PD | | PeloTom_ |
 
 Power cables for the Jetson Nano
 --------------------------------
