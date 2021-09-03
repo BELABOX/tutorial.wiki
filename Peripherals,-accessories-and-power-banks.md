@@ -34,8 +34,8 @@ Modems
 | Huawei E3372-320 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | rationalirl |
 | Huawei E5576-320 | WiFi may be flaky if used at the same time as USB. Separately both WiFi and USB seem solid | rationalirl |
 | Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
-| Inseego 8800L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | Replaisment |
-| Inseego M2100 | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | Replaisment |
+| Inseego 8800L | If using USB, go to Preferences (via web UI) and set "USB mode when connected to a computer" to "Internet access via USB and Wi-Fi" and uncheck "Prompt on USB connection" otherwise it will ask every time you boot. | Replaisment |
+| Inseego M2100 | If using USB, go to Preferences (via web UI) and set "USB mode when connected to a computer" to "Internet access via USB and Wi-Fi" and uncheck "Prompt on USB connection" otherwise it will ask every time you boot. | Replaisment |
 | Netgear Unite Explore AC815S | | PeloTom_ |
 | Netgear Nighthawk M1 | | PeloTom_ |
 | Netgear Nighthawk M2 4G | MR2100, Firmware: NTGX24_10.17.10.00 - Used via ethernet only, Australian version. | MeatSnackx |
