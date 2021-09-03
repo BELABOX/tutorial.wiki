@@ -38,3 +38,4 @@ Modems
 | Inseego M2100 | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | Replaisment |
 | Netgear Unite Explore AC815S | | PeloTom_ |
 | Netgear Nighthawk M1 | | PeloTom_ |
+| Netgear Nighthawk M2 4G | MR2100, Firmeware: NTGX24_10.17.10.00 - Used via ethernet only, Australian version | MeatSnackx |
