@@ -1,4 +1,8 @@
-Update srtla first.
+Update srtla first:
+
+    cd srtla
+    git pull
+    make
 
 Stop belaUI:
 
