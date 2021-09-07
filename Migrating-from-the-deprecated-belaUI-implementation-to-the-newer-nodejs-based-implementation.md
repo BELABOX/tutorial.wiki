@@ -1,3 +1,5 @@
+Update srtla first.
+
 Stop belaUI:
 
     sudo systemctl stop belaUI
