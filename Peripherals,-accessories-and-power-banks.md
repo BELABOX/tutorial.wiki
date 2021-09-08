@@ -10,7 +10,7 @@ Power banks
 | Anker Portable Charger 26800mAh | | ANHstradamus |
 | Baseus 65W 30,000 mAh USB-C PD | | PeloTom_ |
 | Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
-| RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery | monkeybananas
+| RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again on the moniker iSmart. | monkeybananas
 | USB C Power Bank RAVPower 26800 PD Portable Charger 26800mAh 30W| 30W Power Delivery, No longer sold on Amazon | specialprograms
 
 
