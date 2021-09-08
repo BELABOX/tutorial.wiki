@@ -11,6 +11,8 @@ Power banks
 | Baseus 65W 30,000 mAh USB-C PD | | PeloTom_ |
 | Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery | monkeybananas
+| USB C Power Bank RAVPower 26800 PD Portable Charger 26800mAh 30W| 30W Power Delivery, No longer sold on Amazon | specialprograms
+
 
 Power cables for the Jetson Nano
 --------------------------------
@@ -27,7 +29,7 @@ Capture cards
 | Capture card | Notes | Tested by |
 |--------------|-------|-----------|
 | Camlink 4K | The go-to capture card. Possibly the only relatively cheap capture card that does uncompressed video at the full framerate | rationalirl |
-
+| DDU Video Capture Card | The infamous $15 USB 2 capture card. Works very well for its price. | special programs |
 
 Modems
 ------
@@ -42,3 +44,4 @@ Modems
 | Netgear Unite Explore AC815S | | PeloTom_ |
 | Netgear Nighthawk M1 | | PeloTom_ |
 | Netgear Nighthawk M2 4G | MR2100, Firmware: NTGX24_10.17.10.00 - Used via ethernet only, Australian version. | MeatSnackx |
+| NETGEAR AC797 | Used over USB | special programs |
