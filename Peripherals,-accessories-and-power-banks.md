@@ -46,3 +46,4 @@ Modems
 | Netgear Nighthawk M1 | | PeloTom_ |
 | Netgear Nighthawk M2 4G | MR2100, Firmware: NTGX24_10.17.10.00 - Used via ethernet only, Australian version. | MeatSnackx |
 | NETGEAR AC797 | Used over USB | special programs |
+| Inseego 8800L | Hotspot devices for use on the Verizon Network.  Quite prone to overheating. Be sure to get firmware updates for this device as it fixes a number of issues, though they *might* only be received when used on Verizon itself. | monkeybananas |
