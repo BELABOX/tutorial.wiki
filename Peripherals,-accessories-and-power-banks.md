@@ -9,7 +9,7 @@ Power banks
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Anker Portable Charger 26800mAh | | ANHstradamus |
 | Baseus 65W 30,000 mAh USB-C PD | | PeloTom_ |
-| MAXOAK K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
+| Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery | monkeybananas
 
 Power cables for the Jetson Nano
