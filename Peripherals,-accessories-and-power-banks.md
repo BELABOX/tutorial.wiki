@@ -47,6 +47,6 @@ Modems
 | Netgear Nighthawk M2 4G | MR2100, Firmware: NTGX24_10.17.10.00 - Used via ethernet only, Australian version. | MeatSnackx |
 | NETGEAR AC797 | Used over USB | special programs |
 | Inseego 8800L | Tested in the US.  Hotspot device for use on Verizon.  It can be tethered via WiFi or USB. USB-C Connector. Quite prone to overheating. Be sure to get firmware updates as it fixes a number of issues, though the updates *might* only be able to be downloaded when on Verizon itself. | monkeybananas |
-| T-Mobile HS1 | Tested in the US. Hotspot device for use on T-Mobile. HS1 might not be the official name. Can be tethered via WiFi or USB.  USB-C Connector. |
+| T-Mobile HS1 | Tested in the US. Hotspot device for use on T-Mobile. HS1 might not be the official name. Can be tethered via WiFi or USB.  USB-C Connector. | monkeybananas |
 | Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Used via USB and Ethernet tethering. Device may be affected by overheating, though I haven't encountered such. | monkeybananas |
 | Pixel 3a XL (used as a modem) | Tested in the US on Visible. Used via USB and Ethernet tethering. Device may be affected by overheating, though I haven't encountered such. | monkeybananas |
