@@ -17,7 +17,7 @@ Power cables for the Jetson Nano
 | Power cable | Connector types | Notes | Tested by |
 |-------------|-----------------|-------|-----------|
 | [iSOUL Micro USB Cable 15cm](https://www.amazon.co.uk/gp/product/B083R6NV7P/) | USB-A to micro USB | For Jetson Nano 4GB. Lowest voltage drop from the micro USB cables I've tested | rationalirl |
-| Monoprice USB-A to Micro B 2.0 Cable - 5-Pin, 28/24AWG, 1.5ft | USB-A to Micro USB  | Used with Jetson Nano 4GB | Replaisment |
+| Monoprice USB-A to Micro B 2.0 Cable 28/24AWG 1.5ft | USB-A to Micro USB  | Used with Jetson Nano 4GB | Replaisment |
 
 
 Capture cards
