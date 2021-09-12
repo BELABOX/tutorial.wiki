@@ -50,3 +50,4 @@ Modems
 | T-Mobile HS1 | Tested in the US. Hotspot device for use on T-Mobile. HS1 might not be the official name, and the device might only be available through the T-Mobile Test Drive program.  Can be tethered via WiFi or USB.  USB-C Connector. | monkeybananas |
 | Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Successfully tethered via: USB. Device may be affected by overheating. | monkeybananas |
 | Pixel 3a XL (used as a modem) | Tested in the US on Visible. Successfully tethered via: USB, Ethernet. Device may be affected by overheating. | monkeybananas |
+| iPhone (used as a modem, iOS 13.3 & iOS 14.3) | Cannot be used for tethering. iPhone does not recognize the Nano and does not share its connection over USB. Widely known issue, that iOS tethering is broken on Linux, especially on iOS 14. | specialprograms |
