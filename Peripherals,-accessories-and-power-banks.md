@@ -51,3 +51,7 @@ Modems
 | Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Successfully tethered via: USB. Device may be affected by overheating. | monkeybananas |
 | Pixel 3a XL (used as a modem) | Tested in the US on Visible. Successfully tethered via: USB, Ethernet. Device may be affected by overheating. | monkeybananas |
 | iPhone (used as a modem, iOS 13.3 & iOS 14.3) | Cannot be used for tethering. iPhone does not recognize the Nano and does not share its connection over USB. Widely known issue, that iOS tethering is broken on Linux, especially on iOS 14. | specialprograms |
+
+Routers, USB Wifi Dongles & Adapters
+------
+| GL.iNet GL-MT300N-V2 | When it works, it works well. But modem is prone to dropping wifi signals that it's relaying to the nano. Also, connecting to the modem over wifi can be very hit & miss. Sometimes the router doesn't broadcast its own wifi signal, forcing the user to restart multiple times until it works. | specialprograms |
