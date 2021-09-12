@@ -54,4 +54,6 @@ Modems
 
 Routers, USB Wifi Dongles & Adapters
 ------
+| Device | Notes | Tested by |
+|------------|-------|-----------|
 | GL.iNet GL-MT300N-V2 | When it works, it works well. But modem is prone to dropping wifi signals that it's relaying to the nano. Also, connecting to the modem over wifi can be very hit & miss. Sometimes the router doesn't broadcast its own wifi signal, forcing the user to restart multiple times until it works. | specialprograms |
