@@ -24,7 +24,7 @@ Set up the updated belaUI:
     npm install
     cp ../belaUI-old/setup.json .
 
-Set a web interface password by editing `config.json` and replacing `changeme` with your chosen password.
+Set a web interface password by editing `config.json` (e.g. `nano config.json`) and replacing `changeme` with your chosen password.
 
 Test the new installation and configure it by starting it with:
 
