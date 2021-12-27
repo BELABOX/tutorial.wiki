@@ -12,7 +12,7 @@ Power banks
 | Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. | monkeybananas |
 | USB C Power Bank RAVPower 26800 PD Portable Charger 26800mAh 30W| 30W Power Delivery, No longer sold on Amazon | specialprograms |
-| TOPK 20000mAh 20W PD QC3.0 | Specced for 3A output on all ports, tested both USB-A and USB-C | rationalirl |
+| TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C | rationalirl |
 
 Power cables for the Jetson Nano
 --------------------------------
