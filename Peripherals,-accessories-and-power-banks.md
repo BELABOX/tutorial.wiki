@@ -7,9 +7,9 @@ Power banks
 |------------|-------|-----------|
 | Anker Portable Charger 26800mAh | | ANHstradamus |
 | Baseus 65W 30,000 mAh USB-C PD | | PeloTom_ |
-| Mophie 3XL | Use the USB-A port for powering the Jetson, not the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
-| Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
+| Miady 30W PD Portable Charger 26800mAh | | rationalirl |
+| Mophie 3XL | Use the USB-A port for powering the Jetson, not the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. | monkeybananas |
 | RAVPower 26800 PD Portable Charger 26800mAh 30W USB C Power Bank | 30W Power Delivery, No longer sold on Amazon | specialprograms |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl |
