@@ -53,8 +53,8 @@ Modems
 | Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Successfully tethered via: USB. Device may be affected by overheating. | monkeybananas |
 | Pixel 3a XL (used as a modem) | Tested in the US on Visible. Successfully tethered via: USB, Ethernet. Device may be affected by overheating. | monkeybananas |
 | T-Mobile HS1 | Tested in the US. Hotspot device for use on T-Mobile. HS1 might not be the official name, and the device might only be available through the T-Mobile Test Drive program.  Can be tethered via WiFi or USB.  USB-C Connector. | monkeybananas |
-| TP-Link M7350 | USB tethering works fine. Battery must be left in to function (even when charging). It does detect heat but doesn't usually give me issues. | spiderfaced |
-| TP-Link M7650 | USB tethering works fine. Battery must be left in to function (even when charging). It does detect heat but doesn't usually give me issues. | spiderfaced |
+| TP-Link M7350 | USB tethering works fine. Battery must be left in. It does detect heat but doesn't usually give me issues. | spiderfaced |
+| TP-Link M7650 | USB tethering works fine. Battery must be left in. It does detect heat but doesn't usually give me issues. | spiderfaced |
 | ZTE MF823 | Can be cumbersome to get into IP mode. | Marlow |
 
 Routers, USB Wifi Dongles & Adapters
