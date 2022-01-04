@@ -5,13 +5,13 @@ Power banks
 
 | Power bank | Notes | Tested by |
 |------------|-------|-----------|
-| Mophie 3XL | Use the USB-A port for powering the Jetson, not the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
-| Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Anker Portable Charger 26800mAh | | ANHstradamus |
 | Baseus 65W 30,000 mAh USB-C PD | | PeloTom_ |
+| Mophie 3XL | Use the USB-A port for powering the Jetson, not the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
+| Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. | monkeybananas |
-| USB C Power Bank RAVPower 26800 PD Portable Charger 26800mAh 30W| 30W Power Delivery, No longer sold on Amazon | specialprograms |
+| RAVPower 26800 PD Portable Charger 26800mAh 30W USB C Power Bank | 30W Power Delivery, No longer sold on Amazon | specialprograms |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl |
 
 Power cables for the Jetson Nano
@@ -19,12 +19,11 @@ Power cables for the Jetson Nano
 
 | Power cable | Connector types | Notes | Tested by |
 |-------------|-----------------|-------|-----------|
-| [iSOUL Micro USB Cable 15cm](https://www.amazon.co.uk/gp/product/B083R6NV7P/) | USB-A to micro USB | For Jetson Nano 4GB. Lowest voltage drop from the micro USB cables I've tested | rationalirl |
-| [Monoprice USB-A to Micro B 2.0 Cable 28/24AWG 1.5ft](https://www.monoprice.com/product?p_id=5458) | USB-A to Micro USB  | Used with Jetson Nano 4GB | Replaisment |
 | [Fasgear USB-C to USB-C Cable 50cm / 19.69in](https://smile.amazon.com/gp/product/B088DF5BPL/) | USB-C to USB-C | Used with the 4GB Nano paired with a PD Trigger. | monkeybananas |
-| Genuine GoPro cable | USB-A to USB-C | About 55 cm long. Ships with GoPro cameras and battery chargers, but it doesn't seem to be sold officially on its own. Solid choice for powering a 2GB Jetson Nano from an USB-A port. | rationalirl |
-| [ISOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | For Jetson Nano 2GB. About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
-
+| GoPro Genuine cable | USB-A to USB-C | About 55 cm long. Ships with GoPro cameras and battery chargers, but it doesn't seem to be sold officially on its own. Solid choice for powering a 2GB Jetson Nano from an USB-A port. | rationalirl |
+| [iSOUL Micro USB Cable 15cm](https://www.amazon.co.uk/gp/product/B083R6NV7P/) | USB-A to micro USB | For Jetson Nano 4GB. Lowest voltage drop from the micro USB cables I've tested | rationalirl |
+| [iSOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | For Jetson Nano 2GB. About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
+| [Monoprice USB-A to Micro B 2.0 Cable 28/24AWG 1.5ft](https://www.monoprice.com/product?p_id=5458) | USB-A to Micro USB  | Used with Jetson Nano 4GB | Replaisment |
 
 Capture cards
 -------------
@@ -41,19 +40,21 @@ Modems
 |--------|-------|-----------|
 | Huawei E3372-320 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | rationalirl |
 | Huawei E5576-320 | WiFi may be flaky if used at the same time as USB. Separately both WiFi and USB seem solid | rationalirl |
-| Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
+| iPhone (used as a modem, iOS 13.3 & iOS 14.3) | Cannot be used for tethering. iPhone does not recognize the Nano and does not share its connection over USB. Widely known issue, that iOS tethering is broken on Linux, especially on iOS 14. | specialprograms |
 | Inseego 8800L | If using USB, go to Preferences (via web UI) and set "USB mode when connected to a computer" to "Internet access via USB and Wi-Fi" and uncheck "Prompt on USB connection" otherwise it will ask every time you boot. | Replaisment |
 | Inseego M2100 | If using USB, go to Preferences (via web UI) and set "USB mode when connected to a computer" to "Internet access via USB and Wi-Fi" and uncheck "Prompt on USB connection" otherwise it will ask every time you boot. | Replaisment |
+| Inseego 8800L | Tested in the US.  Hotspot device for use on Verizon.  It can be tethered via WiFi or USB. Quite prone to overheating. Be sure to get firmware updates as it fixes a number of issues, though the updates *might* only be able to be downloaded when on Verizon itself. | monkeybananas |
 | Netgear Unite Explore AC815S | | PeloTom_ |
-| Netgear Nighthawk M1 | | PeloTom_ |
+| Netgear Nighthawk M1 | MR1100 | PeloTom_ |
 | Netgear Nighthawk M2 4G | MR2100, Firmware: NTGX24_10.17.10.00 - Used via ethernet only, Australian version. | MeatSnackx |
 | Netgear Nighthawk M5 5G | MR5200 - Used via ethernet only | Marlow |
 | NETGEAR AC797 | Used over USB | special programs |
-| Inseego 8800L | Tested in the US.  Hotspot device for use on Verizon.  It can be tethered via WiFi or USB. Quite prone to overheating. Be sure to get firmware updates as it fixes a number of issues, though the updates *might* only be able to be downloaded when on Verizon itself. | monkeybananas |
-| T-Mobile HS1 | Tested in the US. Hotspot device for use on T-Mobile. HS1 might not be the official name, and the device might only be available through the T-Mobile Test Drive program.  Can be tethered via WiFi or USB.  USB-C Connector. | monkeybananas |
+| Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
 | Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Successfully tethered via: USB. Device may be affected by overheating. | monkeybananas |
 | Pixel 3a XL (used as a modem) | Tested in the US on Visible. Successfully tethered via: USB, Ethernet. Device may be affected by overheating. | monkeybananas |
-| iPhone (used as a modem, iOS 13.3 & iOS 14.3) | Cannot be used for tethering. iPhone does not recognize the Nano and does not share its connection over USB. Widely known issue, that iOS tethering is broken on Linux, especially on iOS 14. | specialprograms |
+| T-Mobile HS1 | Tested in the US. Hotspot device for use on T-Mobile. HS1 might not be the official name, and the device might only be available through the T-Mobile Test Drive program.  Can be tethered via WiFi or USB.  USB-C Connector. | monkeybananas |
+| TP-Link M7350 | USB tethering works fine. Battery must be left in to function (even when charging). It does detect heat but doesn't usually give me issues. | spiderfaced |
+| TP-Link M7650 | USB tethering works fine. Battery must be left in to function (even when charging). It does detect heat but doesn't usually give me issues. | spiderfaced |
 | ZTE MF823 | Can be cumbersome to get into IP mode. | Marlow |
 
 Routers, USB Wifi Dongles & Adapters
