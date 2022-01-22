@@ -6,7 +6,7 @@ Power banks
 | Power bank | Notes | Tested by |
 |------------|-------|-----------|
 | Anker Portable Charger 26800mAh | | ANHstradamus |
-| Baseus 65W 30,000 mAh USB-C PD | | PeloTom_ |
+| Baseus 65W 30,000 mAh USB-C PD | https://www.amazon.com/30000mah-Baseus-Portable-Charger-Charging/dp/B08JV4W4NY/ | PeloTom_ |
 | Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Mophie 3XL | Use the USB-A port for powering the Jetson, not the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
