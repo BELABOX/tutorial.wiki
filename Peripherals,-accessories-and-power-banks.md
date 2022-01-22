@@ -38,6 +38,8 @@ Modems
 
 | Modems | Notes | Tested by |
 |--------|-------|-----------|
+| Huawei E3372h-607 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | Nokternl |
+| Huawei E8372h-608 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | Nokternl |
 | Huawei E3372-320 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | rationalirl |
 | Huawei E5576-320 | WiFi may be flaky if used at the same time as USB. Separately both WiFi and USB seem solid | rationalirl |
 | iPhone (used as a modem, iOS 13.3 & iOS 14.3) | Cannot be used for tethering. iPhone does not recognize the Nano and does not share its connection over USB. Widely known issue, that iOS tethering is broken on Linux, especially on iOS 14. | specialprograms |
