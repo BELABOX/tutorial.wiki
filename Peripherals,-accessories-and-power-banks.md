@@ -13,7 +13,7 @@ Power banks
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. | monkeybananas |
 | RAVPower 26800 PD Portable Charger 26800mAh 30W USB C Power Bank | 30W Power Delivery, No longer sold on Amazon | specialprograms |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl |
-| [Imuto 45W PD Power Bank USB C Input/Output, 27000mAh 3-Port Portable Charger with LCD Display](https://www.amazon.com.au/gp/product/B07PJ6KVJT/) | Can power the Jetson Nano 2GB 5W mode (5v fan set to full power) + Elgato Camlink + Sony FDR-X3000 camera, for roughly 11 hours 20 minutes (5% battery left). Did not use type-c port | MeatSnackx|
+| [Imuto 45W PD Power Bank USB C Input/Output, 27000mAh 3-Port Portable Charger with LCD Display](https://www.amazon.com.au/gp/product/B07PJ6KVJT/) | Can power the Jetson Nano 2GB 5W mode (5v fan set to full power) + Elgato Camlink + Sony FDR-X3000 camera + TP-Link Archer T2U Plus Wireless AC600 USB Adapter (idle), for roughly 11 hours 20 minutes (5% battery left). Did not use type-c port | MeatSnackx|
 
 Power cables for the Jetson Nano
 --------------------------------
