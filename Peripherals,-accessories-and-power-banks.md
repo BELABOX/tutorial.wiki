@@ -24,6 +24,8 @@ Power cables for the Jetson Nano
 | GoPro Genuine cable | USB-A to USB-C | About 55 cm long. Ships with GoPro cameras and battery chargers, but it doesn't seem to be sold officially on its own. Solid choice for powering a 2GB Jetson Nano from an USB-A port. | rationalirl |
 | [iSOUL Micro USB Cable 15cm](https://www.amazon.co.uk/gp/product/B083R6NV7P/) | USB-A to micro USB | For Jetson Nano 4GB. Lowest voltage drop from the micro USB cables I've tested | rationalirl |
 | [iSOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | For Jetson Nano 2GB. About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
+| [mcdodo USB-C cable with charge display 4ft](https://www.amazon.co.uk/gp/product/B094NK9ZK6) | USB-A to USB-C  | Used with Jetson Nano 2GB | Marlow |
+| [mcdodo microUSB cable with charge display 4ft](https://www.amazon.co.uk/gp/product/B094NF5JND) | USB-A to Micro USB  | Used with Jetson Nano 4GB | Marlow |
 | [Monoprice USB-A to Micro B 2.0 Cable 28/24AWG 1.5ft](https://www.monoprice.com/product?p_id=5458) | USB-A to Micro USB  | Used with Jetson Nano 4GB | Replaisment |
 
 Capture cards
