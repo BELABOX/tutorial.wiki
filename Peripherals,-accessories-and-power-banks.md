@@ -5,10 +5,10 @@ Power banks
 
 | Power bank | Notes | Tested by |
 |------------|-------|-----------|
-| Anker PowerCore Metro Essential 20000 PD | | Marlow |
+| Anker PowerCore Metro Essential 20000 PD | Output 5V 3A | Marlow |
 | Anker Portable Charger 26800mAh | | ANHstradamus |
-| Anker PowerCore+ 26800 PD 45W | | Marlow |
-| Ansmann 24 (Model 1700-0112) | On the QC3.0 port | Marlow |
+| Anker PowerCore+ 26800 PD 45W | Max output 2.4A per USB-A port | Marlow |
+| Ansmann 24 (Model 1700-0112) | On the QC3.0 port - Output 5V 3A | Marlow |
 | [Baseus 65W 30,000 mAh USB-C PD](https://www.amazon.com/30000mah-Baseus-Portable-Charger-Charging/dp/B08JV4W4NY/) | Can power Belabox 2GB + USB Type-C 4-Port USB hub and 4 connections, lasts roughly 14 hours (Using RTMP Pipeline, No Camlink) | PeloTom_ / b3ck|
 | Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
