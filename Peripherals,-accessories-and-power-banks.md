@@ -10,13 +10,15 @@ Power banks
 | Anker PowerCore+ 26800 PD 45W | Max output 2.4A per USB-A port, max total output 3A | Marlow |
 | Ansmann 24 (Model 1700-0112) | On the QC3.0 port - Output 5V 3A | Marlow |
 | [Baseus 65W 30,000 mAh USB-C PD](https://www.amazon.com/30000mah-Baseus-Portable-Charger-Charging/dp/B08JV4W4NY/) | Can power Belabox 2GB + USB Type-C 4-Port USB hub and 4 connections, lasts roughly 14 hours (Using RTMP Pipeline, No Camlink) | PeloTom_ / b3ck|
+| [Imuto 45W PD Power Bank USB C Input/Output, 27000mAh 3-Port Portable Charger with LCD Display](https://www.amazon.com.au/gp/product/B07PJ6KVJT/) | Can power the Jetson Nano 2GB 5W mode (5v fan set to full power) + Elgato Camlink + Sony FDR-X3000 camera + TP-Link Archer T2U Plus Wireless AC600 USB Adapter (idle), for roughly 11 hours 20 minutes (5% battery left). Did not use type-c port | MeatSnackx|
+| Krisdonia NJF-2 25000 | Max output 5V/3A per port, all ports can be used, 2 x USB-A, 1x USB-C, 1x DC | Marlow |
 | Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Mophie 3XL | Use the USB-A port for powering the Jetson, not the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. | monkeybananas |
 | RAVPower 26800 PD Portable Charger 26800mAh 30W USB C Power Bank | 30W Power Delivery, No longer sold on Amazon | specialprograms |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl |
-| [Imuto 45W PD Power Bank USB C Input/Output, 27000mAh 3-Port Portable Charger with LCD Display](https://www.amazon.com.au/gp/product/B07PJ6KVJT/) | Can power the Jetson Nano 2GB 5W mode (5v fan set to full power) + Elgato Camlink + Sony FDR-X3000 camera + TP-Link Archer T2U Plus Wireless AC600 USB Adapter (idle), for roughly 11 hours 20 minutes (5% battery left). Did not use type-c port | MeatSnackx|
+
 
 Power cables for the Jetson Nano
 --------------------------------
