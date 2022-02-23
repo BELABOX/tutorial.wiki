@@ -5,7 +5,7 @@ Power banks
 
 | Power bank | Notes | Tested by |
 |------------|-------|-----------|
-| Anker PowerCore Metro Essential 20000 PD | Output 5V 3A | Marlow |
+| Anker PowerCore Metro Essential 20000 PD | Outputs 5V 3A | Marlow |
 | Anker Portable Charger 26800mAh | | ANHstradamus |
 | Anker PowerCore+ 26800 PD 45W | Max output 2.4A per USB-A port, max total output 3A | Marlow |
 | Ansmann 24 (Model 1700-0112) | On the QC3.0 port - Output 5V 3A | Marlow |
