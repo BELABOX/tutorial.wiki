@@ -12,7 +12,6 @@ Power banks
 | [Baseus 65W 30,000 mAh USB-C PD](https://www.amazon.com/30000mah-Baseus-Portable-Charger-Charging/dp/B08JV4W4NY/) | Can power Belabox 2GB + USB Type-C 4-Port USB hub and 4 connections, lasts roughly 14 hours (Using RTMP Pipeline, No Camlink) | PeloTom_ / b3ck|
 | [Imuto 45W PD Power Bank USB C Input/Output, 27000mAh 3-Port Portable Charger with LCD Display](https://www.amazon.com.au/gp/product/B07PJ6KVJT/) | Can power the Jetson Nano 2GB 5W mode (5v fan set to full power) + Elgato Camlink + Sony FDR-X3000 camera + TP-Link Archer T2U Plus Wireless AC600 USB Adapter (idle), for roughly 11 hours 20 minutes (5% battery left). Did not use type-c port | MeatSnackx|
 | Krisdonia NJF-2 25000mAh 92.5Wh | Max output 5V/3A per port, all ports can be used, 2 x USB-A, 1x USB-C, 1x DC, also supports other voltages like 8.4V, 9V, 12V and more | Marlow |
-| Maxoak K2 185Wh | Using the 2.1A USB A ports. | Replaisment |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Mophie 3XL | Use the USB-A port for powering the Jetson, not the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. | monkeybananas |
@@ -32,7 +31,6 @@ Power cables for the Jetson Nano
 | [iSOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | For Jetson Nano 2GB. About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
 | [mcdodo USB-C cable with charge display 4ft](https://www.amazon.co.uk/gp/product/B094NK9ZK6) | USB-A to USB-C  | Used with Jetson Nano 2GB | Marlow |
 | [mcdodo microUSB cable with charge display 4ft](https://www.amazon.co.uk/gp/product/B094NF5JND) | USB-A to Micro USB  | Used with Jetson Nano 4GB | Marlow |
-| [Monoprice USB-A to Micro B 2.0 Cable 28/24AWG 1.5ft](https://www.monoprice.com/product?p_id=5458) | USB-A to Micro USB  | Used with Jetson Nano 4GB | Replaisment |
 
 Capture cards
 -------------
