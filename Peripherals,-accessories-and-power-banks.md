@@ -71,6 +71,7 @@ Routers, USB Wifi Dongles & Adapters
 | Device | Notes | Tested by |
 |------------|-------|-----------|
 | GL.iNet GL-MT300N-V2 | When it works, it works well. But modem is prone to dropping wifi signals that it's relaying to the nano. Also, connecting to the modem over wifi can be very hit & miss. Sometimes the router doesn't broadcast its own wifi signal, forcing the user to restart multiple times until it works. | specialprograms |
+| GL.iNet Puli (GL-XE300) | Up to 4G LTE, works well with RJ45 connection. Also supports WiFi, but WiFi issue with the GL-MT300N-V2 not tested (My nano has no wifi module). WiFi seems stable on mobile phone. Has built-in 5,000 mAH battery and charges by USB-C. Take note of radio module when purchasing! | TANKER_06 |
 | Intel Wireless-AC 8265 M.2 | Works great at adding a wifi connection to the Jetson, and as a useable connection for Belabox (tested on home network, and using iPhone as a hotspot). Is installed in the M.2 key E slot under the SOM (which will need to be removed to install). Bluetooth untested. Note - at time of testing the newer Intel AX200 does not work with the Jetson. | R7Goodman |
 
 Powered USB Hubs
