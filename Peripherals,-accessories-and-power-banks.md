@@ -13,7 +13,7 @@ Power banks
 | [Imuto 45W PD Power Bank USB C Input/Output, 27000mAh 3-Port Portable Charger with LCD Display](https://www.amazon.com.au/gp/product/B07PJ6KVJT/) | Can power the Jetson Nano 2GB 5W mode (5v fan set to full power) + Elgato Camlink + Sony FDR-X3000 camera + TP-Link Archer T2U Plus Wireless AC600 USB Adapter (idle), for roughly 11 hours 20 minutes (5% battery left). Did not use type-c port | MeatSnackx|
 | Krisdonia NJF-2 25000mAh 92.5Wh | Max output 5V/3A per port, all ports can be used, 2 x USB-A, 1x USB-C, 1x DC, also supports other voltages like 8.4V, 9V, 12V and more | Marlow |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
-| Mophie 3XL | Use the USB-A port for powering the Jetson, not the USB-C port. Available refurbished for around £30 in the UK. | rationalirl |
+| Mophie 3XL | Available refurbished for around £30 in the UK. | rationalirl |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. | monkeybananas |
 | RAVPower 26800 PD Portable Charger 26800mAh 30W USB C Power Bank | 30W Power Delivery, No longer sold on Amazon | specialprograms |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl |
@@ -32,6 +32,7 @@ Power cables for the Jetson Nano
 | [iSOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | For Jetson Nano 2GB. About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
 | [mcdodo USB-C cable with charge display 4ft](https://www.amazon.co.uk/gp/product/B094NK9ZK6) | USB-A to USB-C  | Used with Jetson Nano 2GB | Marlow |
 | [mcdodo microUSB cable with charge display 4ft](https://www.amazon.co.uk/gp/product/B094NF5JND) | USB-A to Micro USB  | Used with Jetson Nano 4GB | Marlow |
+| [CLEEFUN Short USB C to USB C Cable 0.3M](https://www.amazon.co.uk/gp/product/B08YYM7RGY) | USB-C to USB-C | Used with the Jetson 2GB and PD power banks | rationalirl |
 
 Capture cards
 -------------
