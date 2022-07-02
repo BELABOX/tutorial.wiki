@@ -60,7 +60,7 @@ Modems
 | Inseego 8800L | Tested in the US.  Hotspot device for use on Verizon.  It can be tethered via WiFi or USB. Quite prone to overheating. Be sure to get firmware updates as it fixes a number of issues, though the updates *might* only be able to be downloaded when on Verizon itself. | monkeybananas |
 | Netgear Unite Explore AC815S | | PeloTom_ |
 | Netgear Nighthawk M1 | MR1100 | PeloTom_ |
-| Netgear Nighthawk M2 4G | MR2100, Firmware: NTGX24_10.17.10.00 - Used via ethernet only, Australian version. | MeatSnackx |
+| Netgear Nighthawk M2 4G | MR2100, Firmware: NTGX24_10.17.10.00 - Used via ethernet only, Australian version tested by MeatSnackx. UK version, firmware NTGX24_10.17.08.00 tested by rationalirl: major stability issues, it tends to disconnect entirely from the network when used around other modems. Battery must be removed because it overheats in use. Draws too much power to be USB tethered directly to the Jetson. Don't buy it. | MeatSnackx, rationalirl |
 | Netgear Nighthawk M5 5G | MR5200 - Used via ethernet only | Marlow |
 | NETGEAR AC797 | Used over USB | special programs |
 | Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
