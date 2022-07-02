@@ -1,6 +1,6 @@
 This is a list of devices which have been successfully used to build BELABOX-based streaming setups. Note that this is not a curated list and  an entry here doesn't guarantee that a product will necessarily be suitable for your needs.
 
-**Don't add any devices which require additional drivers to be installed or manual configuration of the Jetson**
+**Don't add any devices which require additional drivers to be installed or manual configuration on the Jetson board**
 
 Power banks
 -----------
