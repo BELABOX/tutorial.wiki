@@ -72,6 +72,8 @@ Modems
 | TP-Link M7650 | USB tethering works fine. Battery must be left in. It does detect heat but doesn't usually give me issues. | spiderfaced |
 | ZTE MF823 | Can be cumbersome to get into IP mode. | Marlow |
 | ZTE MF920U | Not recommended. It works via USB or WiFi, but it's one of those LTE devices with small buffers; it drops packets even under low congestion, which will make streams more likely to glitch. | rationalirl |
+| Fujisoft FSU040U | Recognized by Bela, hits every major band in Japan, Tested with Docomo, Softbank and AU | ItsGaijira |
+
 
 Routers 
 ------
