@@ -73,6 +73,8 @@ Modems
 | ZTE MF823 | Can be cumbersome to get into IP mode. | Marlow |
 | ZTE MF920U | Not recommended. It works via USB or WiFi, but it's one of those LTE devices with small buffers; it drops packets even under low congestion, which will make streams more likely to glitch. | rationalirl |
 | Fujisoft FSU040U | Recognized by Bela, hits every major band in Japan, Tested with Docomo, Softbank and AU | ItsGaijira |
+| Sharp SH-52A | Tested with Ethernet and USB, both works, but this device runs hot. | ItsGaijira |
+| Sharp SH-52B | Recognized over USB, will not work with ethernet using a USB-C to ethernet adapter | ItsGaijira |
 
 
 Routers 
