@@ -12,7 +12,7 @@ Power banks
 | Anker PowerCore+ 26800 PD 45W | Max output 2.4A per USB-A port, max total output 3A | Marlow & BVK2 |
 | Ansmann 24 (Model 1700-0112) | On the QC3.0 port - Outputs 5V 3A | Marlow |
 | [Baseus 65W 30,000 mAh USB-C PD](https://www.amazon.com/30000mah-Baseus-Portable-Charger-Charging/dp/B08JV4W4NY/) | Can power Belabox 2GB + USB Type-C 4-Port USB hub and 4 connections, lasts roughly 14 hours (Using RTMP Pipeline, No Camlink). "2GB, 2 wifi, eth0, camlink + x3000 and around 7.5 hours max tested by MeatSnack" | PeloTom_ / b3ck / MeatSnack|
-| [Krisdonia NJF-5X 50000mAh Laptop Power Bank](https://www.amazon.com/dp/B074N1B15F) | 5/9/12/16/19/20V. Max output 5V/3A per port, all ports can be used. Outputs: USB-C, 2x USB-A, DC-out - Input: DC-in. | BVK2 |
+| [Krisdonia NJF-5X 50000mAh Laptop Power Bank](https://www.amazon.com/dp/B074N1B15F) | 5/9/12/16/19/20V. Max output 5V/3A per port, all ports can be used. Outputs: USB-C, 2x USB-A, DC-out - Input: DC-in. | BVK2 / The Crane Couple |
 | Krisdonia NJF-2 25000mAh 92.5Wh | Max output 5V/3A per port, all ports can be used, 2 x USB-A, 1x USB-C, 1x DC, also supports other voltages like 8.4V, 9V, 12V and more | Marlow |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Mophie 3XL | Available refurbished for around £30 in the UK. | rationalirl |
