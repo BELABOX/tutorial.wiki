@@ -16,7 +16,7 @@ Power banks
 | Krisdonia NJF-2 25000mAh 92.5Wh | Max output 5V/3A per port, all ports can be used, 2 x USB-A, 1x USB-C, 1x DC, also supports other voltages like 8.4V, 9V, 12V and more | Marlow |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Mophie 3XL | Available refurbished for around £30 in the UK. | rationalirl |
-| RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. Updated 2022-07-06: I'm currently revisiting these power banks to see if they're still a viable choice. | monkeybananas |
+| RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may be able to find their products again under the moniker: iSmart. | monkeybananas |
 | RAVPower 26800 PD Portable Charger 26800mAh 30W USB C Power Bank | 30W Power Delivery, No longer sold on Amazon | specialprograms |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl |
 | Insignia 80W 26,800 mAh (Model NS-PWLB80R) | | Replaisment |
