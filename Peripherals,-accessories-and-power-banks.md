@@ -43,7 +43,7 @@ Capture cards
 
 | Capture card | Notes | Tested by |
 |--------------|-------|-----------|
-| Camlink 4K | **Currently the only supported capture card.** Possibly the only relatively cheap capture card that does uncompressed video at the full framerate | rationalirl, monkeybananas, and most everyone else |
+| Camlink 4K | **Currently the only supported capture card.** Uncompressed video up to 1080p60 or 4k30 | rationalirl, monkeybananas, and most everyone else |
 | AVerMedia Live Streamer Cap 4K (BU113) | Equivalent to the Camlink 4k in performance and pricing. rationalirl: Possible issues due to it not auto-detecting resolution and framerate. Definitely don't buy if you're using a 50Hz / PAL HDMI signal | Marlow |
 | DDU Video Capture Card | The infamous $15 USB 2 capture card. Works very well for its price. _Edit by Monkeybananas:_ for testing these cards are probably fine, however the output offered is of relative low quality compared to the Camlink 4k.  Anecdotally speaking, these cards seem to have poor quality control as well. | special programs |
 
