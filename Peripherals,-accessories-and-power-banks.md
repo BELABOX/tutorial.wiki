@@ -77,6 +77,7 @@ Modems
 | Fujisoft FSU040U | Recognized by Bela, hits every major band in Japan, Tested with Docomo, Softbank and AU | ItsGaijira |
 | Sharp SH-52A | Tested with Ethernet and USB, both works, but this device runs hot. | ItsGaijira |
 | Sharp SH-52B | Recognized over USB, will not work with ethernet using a USB-C to ethernet adapter | ItsGaijira |
+| TP-Link M7200 | Works well over USB and WiFi. | Murrito |
 
 
 Routers 
