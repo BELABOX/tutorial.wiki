@@ -76,6 +76,7 @@ Modems
 | Sharp SH-52A | Tested with Ethernet and USB, both works, but this device runs hot. | ItsGaijira |
 | Sharp SH-52B | Recognized over USB, will not work with ethernet using a USB-C to ethernet adapter | ItsGaijira |
 | TP-Link M7200 | Works well over USB and WiFi. | Murrito |
+| Alcatel IK41VE1 | Works well over USB. | Murrito |
 
 
 Routers 
