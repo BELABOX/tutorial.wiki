@@ -77,6 +77,7 @@ Modems
 | Sharp SH-52B | Recognized over USB, will not work with ethernet using a USB-C to ethernet adapter | ItsGaijira |
 | TP-Link M7200 | Works well over USB and WiFi. | Murrito |
 | Alcatel IK41VE1 | Works well over USB. | Murrito |
+| ZTE MF79U | Works well over USB and WiFi. | Murrito |
 
 
 Routers 
