@@ -63,9 +63,14 @@ Modems
 | Netgear Nighthawk M5 5G | MR5200 - Used via ethernet only | Marlow |
 | NETGEAR AC797 | Used over USB | special programs |
 | Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
-| Google Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Device may be affected by overheating. | monkeybananas |
-| Google Pixel 3a XL (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Device may be affected by overheating. | monkeybananas |
-| Google Pixel 4a 5g (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Device may be affected by overheating. | monkeybananas | 
+| Google Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Software modifications of varying complexity might be required depending on the cell carrier your using. 
+Device may be affected by overheating. | monkeybananas |
+| Google Pixel 4 (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Software modifications of varying complexity might be required depending on the cell carrier your using. 
+Device may be affected by overheating. | monkeybananas |
+| Google Pixel 3a XL (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Software modifications of varying complexity might be required depending on the cell carrier your using. 
+Device may be affected by overheating. | monkeybananas |
+| Google Pixel 4a 5g (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Software modifications of varying complexity might be required depending on the cell carrier your using. 
+Device may be affected by overheating. | monkeybananas | 
 | T-Mobile HS1 | Tested in the US. Hotspot device for use on T-Mobile. HS1 might not be the official name, and the device might only be available through the T-Mobile Test Drive program.  Can be tethered via WiFi or USB.  USB-C Connector. | monkeybananas |
 | Verizon Inseego 8800L | Tested in the US.  Hotspot device for use on Verizon.  It can be tethered via WiFi or USB. Quite prone to overheating. Be sure to get firmware updates as it fixes a number of issues, though the updates *might* only be able to be downloaded when on Verizon itself. | monkeybananas |
 | TP-Link M7350 | USB tethering works fine. Battery must be left in. It does detect heat but doesn't usually give me issues. | spiderfaced |
