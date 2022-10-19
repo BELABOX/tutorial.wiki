@@ -63,8 +63,7 @@ Modems
 | Netgear Nighthawk M5 5G | MR5200 - Used via ethernet only | Marlow |
 | NETGEAR AC797 | Used over USB | special programs |
 | Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
-| Google Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Software modifications of varying complexity might be required depending on the cell carrier your using. 
-Device may be affected by overheating. | monkeybananas |
+| Google Pixel 3a (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Software modifications of varying complexity might be required depending on the cell carrier your using. Device may be affected by overheating. | monkeybananas |
 | Google Pixel 4 (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Software modifications of varying complexity might be required depending on the cell carrier your using. 
 Device may be affected by overheating. | monkeybananas |
 | Google Pixel 3a XL (used as a modem) | Tested in the US on AT&T Prepaid and Visible. Tethered via USB, though WiFi and Ethernet probably work fine too. Software modifications of varying complexity might be required depending on the cell carrier your using. 
