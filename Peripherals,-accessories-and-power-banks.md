@@ -79,6 +79,7 @@ Modems
 | TP-Link M7200 | Works well over USB and WiFi. | Murrito |
 | Alcatel IK41VE1 | Works well over USB. | Murrito |
 | ZTE MF79U | Works well over USB and WiFi. | Murrito |
+| D-Link DWM-222 | Works well over USB. Ships with firmware that doesn't allow changing the LAN IP address class. You can not use more than one of those at a time. Firmware must be the latest 2.0.2eu Rev a2 | KezzKezzKezz
 
 
 Routers 
