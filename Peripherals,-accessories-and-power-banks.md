@@ -97,6 +97,8 @@ Wifi Adapters & USB dongles
 | LINCUKOO mini 802.11AC | Included with one variant of the NVIDIA Jetson 2GB kit. I've used it extensively in client mode with good reliability. Supports AP mode, but I haven't tested it much. Note that there seems to be a driver bug preventing more than one of this model to be used at the same time, if multiple dongles are plugged in, usually only one of them will actually be able to transfer data. | rationalirl |
 | TP-Link TL-WN725N | No 5GHz band support. RTL8188EUS chipset. Not tested extensively for reliability | rationalirl |
 | TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | rationalirl |
+| EDIMax 7811Un v1 | Works out of the box, can be configured in AP mode if needed | baldpope |
+| EDIMax 7811Un v2 | Doesn't work out of the box, instructions for installing are available | baldpope |
 
 Powered USB Hubs
 ------
