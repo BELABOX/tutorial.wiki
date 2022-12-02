@@ -98,7 +98,7 @@ Wifi Adapters & USB dongles
 | TP-Link TL-WN725N | No 5GHz band support. RTL8188EUS chipset. Not tested extensively for reliability | rationalirl |
 | TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | rationalirl |
 | EDIMax 7811Un v1 | Works out of the box, can be configured in AP mode if needed | baldpope |
-| EDIMax 7811Un v2 | Doesn't work out of the box, instructions for installing are available | baldpope |
+| EDIMax 7811Un v2 | Doesn't work out of the box, instructions for installing are [available here](https://github.com/BELABOX/tutorial/wiki/_new#edimax-7811un-v2-installation)| baldpope |
 
 Powered USB Hubs
 ------
