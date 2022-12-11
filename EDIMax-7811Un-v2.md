@@ -1,3 +1,5 @@
+# Update: this Wifi adapter is now supported out of the box on an up-to-date BELABOX installation. You don't need to do any of this.
+
 # EDIMax 7811Un v2 Installation
 
 This doc is meant to serve as a brief walkthrough to install the Linux driver for the EDIMax 7811UnV2 USB Wifi adapter.  As you may know, the 7811Un v1 adapter has the kernel driver shipped with most linux distributions already, however the version 2 of the USB adapter is not.  Unfortunately, knowing (for sure) which adapter you purchase isn't a given until you've received the USB adapter.
