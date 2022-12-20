@@ -98,7 +98,7 @@ Wifi Adapters & USB dongles
 | TP-Link TL-WN725N | No 5GHz band support. RTL8188EUS chipset. Not tested extensively for reliability | rationalirl |
 | TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | rationalirl |
 | EDIMax 7811Un v1 | Works out of the box, can be configured in AP mode if needed | baldpope |
-| EDIMax 7811UAC AC600 | Works out of the box, can be configured in AP mode if needed | sir-electric |
+| [EDIMax 7811UAC AC600](https://www.amazon.de/gp/product/B00JML3S66/ref=ppx_yo_dt_b_asin_title_o04_s05?ie=UTF8&th=1) | Works out of the box, can be configured in AP mode if needed. Comes with high-gain antenna and extra cable to mount it further away from electronics | sir-electric |
 
 Powered USB Hubs
 ------
