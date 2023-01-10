@@ -21,7 +21,7 @@ Power banks
 | [Riapow Powerbank 26800 mAh](https://www.amazon.de/gp/product/B08FCLJ9N1/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1) | 3.0 A USB C Fast Charging Portable Charger with LED Display, Mobile Phone Charger, 4 Outputs. Powers Belebox and NETGEAR 5G Router without issues | sir-electric |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl, monkeybananas|
 | Insignia 80W 26,800 mAh (Model NS-PWLB80R) | | Replaisment |
-
+| [Iniu 22.5w 20,000 mAh](https://www.amazon.co.uk/dp/B07YPS5JC5) | Model BI-B5 as tested - Fast Charging - Output: USB-C 5v/3a - USB-A 5v/4.5a over 2 ports. Works best on USB-C. | TicanUK |
 
 Power cables for the Jetson Nano
 --------------------------------
@@ -34,6 +34,8 @@ Power cables for the Jetson Nano
 | [iSOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | For Jetson Nano 2GB. About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
 | [mcdodo USB-C cable with charge display 4ft](https://www.amazon.co.uk/gp/product/B094NK9ZK6) | USB-A to USB-C  | Used with Jetson Nano 2GB | Marlow |
 | [CLEEFUN Short USB C to USB C Cable 0.3M](https://www.amazon.co.uk/gp/product/B08YYM7RGY) | USB-C to USB-C | Used with the Jetson 2GB and PD power banks | rationalirl |
+| [CLEEFUN Short USB A to USB C Cable 0.3M](https://www.amazon.co.uk/gp/product/B098PTV7RX) | USB-A to USB-C | Used with the Jetson 2GB and PD power banks | TicanUK |
+| [RIITOP USB 3.0 Extension Cable Short 0.3m](https://www.amazon.co.uk/gp/product/B08DR3123K) | USB-A to USB-A Extension | Works well with the Elgato Camlink as a replacement cable or with stick modems | TicanUK |
 
 Capture cards
 -------------
@@ -51,6 +53,7 @@ Modems
 |--------|-------|-----------|
 | Huawei E3372h-607 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | Nokternl |
 | Huawei E8372h-608 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | Nokternl |
+| Huawei E8372h-153 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. Can draw way over 1amp in low signal areas | TicanUK |
 | Huawei E3372-320 | Some versions apparently ship with firmware that doesn't allow changing the LAN IP address class. You may not be able to use more than one of those at a time. | rationalirl |
 | Huawei E5576-320 | WiFi may be flaky if used at the same time as USB. Separately both WiFi and USB seem solid | rationalirl |
 | iPhone (used as a modem, iOS 13.3 & iOS 14.3) | Cannot be used for tethering. iPhone does not recognize the Nano and does not share its connection over USB. Widely known issue, that iOS tethering is broken on Linux, especially on iOS 14. | specialprograms |
@@ -79,6 +82,7 @@ Modems
 | Alcatel IK41VE1 | Works well over USB. | Murrito |
 | ZTE MF79U | Works well over USB and WiFi. | Murrito |
 | D-Link DWM-222 | Works well over USB. Ships with firmware that doesn't allow changing the LAN IP address class. You can not use more than one of those at a time. Firmware must be the latest 2.0.2eu Rev a2 | KezzKezzKezz
+| Huawei E5573C | MiFi - Micro-USB - works well on both Wifi and USB | TicanUK |
 
 
 Routers 
@@ -104,4 +108,5 @@ Powered USB Hubs
 | Device | Notes | Tested by |
 |--------|-------|-----------|
 | [iDsonix USB 3.0 Hub, 4-Port 5V / 2A Powered](https://www.amazon.com/gp/product/B08JGPZZJ3/) | Tested with Jetson Nano 2GB, with 4 connections, works well using the RTMP pipeline, and 500mW modems. Note by MeatSnack, "Will not power Elgato 4k camlink." | Jaystreazy / MeatSnack / Marlow |
+| [iDsonix USB 3.0 Hub, 7-Port 5V / 3A Powered](https://www.amazon.co.uk/gp/product/B08K8CGBD6) | Tested with Jetson Nano 2gb and 4gb with 4 modems and 2 wifi dongles. | TicanUK |
 
