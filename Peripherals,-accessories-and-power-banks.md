@@ -110,3 +110,9 @@ Powered USB Hubs
 | [iDsonix USB 3.0 Hub, 4-Port 5V / 2A Powered](https://www.amazon.com/gp/product/B08JGPZZJ3/) | Tested with Jetson Nano 2GB, with 4 connections, works well using the RTMP pipeline, and 500mW modems. Note by MeatSnack, "Will not power Elgato 4k camlink." | Jaystreazy / MeatSnack / Marlow |
 | [iDsonix USB 3.0 Hub, 7-Port 5V / 3A Powered](https://www.amazon.com/iDsonix-Powered-HighSpeed-Transmission-Splitter/dp/B08HSY4FDG) | Tested with Jetson Nano 2gb and 4gb with 4 modems and 2 wifi dongles. | TicanUK |
 
+USB Ethernet Dongles
+------
+| Device | Notes | Tested by |
+|--------|-------|-----------|
+| [Anker PowerExpand USB 3.0](https://www.amazon.com/gp/product/B08CB1QNLT) |  | Marlow |
+| [uni USB to Ethernet Adapter with 3-port USB 3.0 hub](https://www.amazon.com/gp/product/B0871ZHCKK) | Tested with Jetson Nano 2GB and 4GB with and without a WiFi dongle in it. | Marlow |
