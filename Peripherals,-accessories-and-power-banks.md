@@ -114,5 +114,5 @@ USB Ethernet Dongles
 ------
 | Device | Notes | Tested by |
 |--------|-------|-----------|
-| [Anker PowerExpand USB 3.0](https://www.amazon.com/gp/product/B08CB1QNLT) |  | Marlow |
+| [Anker PowerExpand USB 3.0](https://www.amazon.com/gp/product/B08CB1QNLT) | These exist with 2 different chipsets. Both variations tested and working | Marlow |
 | [uni USB to Ethernet Adapter with 3-port USB 3.0 hub](https://www.amazon.com/gp/product/B0871ZHCKK) | Tested with Jetson Nano 2GB and 4GB with and without a WiFi dongle in it. | Marlow |
