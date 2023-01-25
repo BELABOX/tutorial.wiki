@@ -116,3 +116,9 @@ USB Ethernet Dongles
 |--------|-------|-----------|
 | [Anker PowerExpand USB 3.0](https://www.amazon.com/gp/product/B08CB1QNLT) | These exist with 2 different chipsets. Both variations tested and working | Marlow |
 | [uni USB to Ethernet Adapter with 3-port USB 3.0 hub](https://www.amazon.com/gp/product/B0871ZHCKK) | Tested with Jetson Nano 2GB and 4GB with and without a WiFi dongle in it. | Marlow |
+
+HDMI/Camera Power Cables
+------
+| Cable | Notes | Camera | Tested by |
+|-------|-------|--------|-----------|
+| [JSAUX Micro USB Cable Android Charger, (2-Pack 6.6FT)](https://www.amazon.com/gp/product/B07H91JTCD) | 1/25/23: Been using for a good 7 months now and things have been fine. | Sony HDR-AS300 | BVK2
