@@ -8,8 +8,8 @@ Power banks
 | Power bank | Notes | Tested by |
 |------------|-------|-----------|
 | Anker PowerCore Metro Essential 20000 PD | Outputs 5V 3A | Marlow |
-| Anker Portable Charger 26800mAh | Note by BVK2 7/13/22: Both ports charge at 5V/3A. 3 USB-A output ports. | ANHstradamus & BVK2 |
-| Anker PowerCore+ 26800 PD 45W | Max output 2.4A per USB-A port, max total output 3A | Marlow & BVK2 |
+| [Anker Portable Charger 26800mAh](https://www.amazon.com/Anker-PowerCore-Portable-Double-Speed-Recharging/dp/B01JIWQPMW) | Note by BVK2 7/13/22: Both ports charge at 5V/3A. 3 USB-A output ports. | ANHstradamus & BVK2 |
+| [Anker PowerCore+ 26800 PD 45W](https://www.amazon.com/Anker-PowerCore-Portable-Capacity-PowerPort/dp/B01K6TA748) | Max output 2.4A per USB-A port, max total output 3A | Marlow & BVK2 |
 | Ansmann 24 (Model 1700-0112) | On the QC3.0 port - Outputs 5V 3A | Marlow |
 | [Baseus 65W 30,000 mAh USB-C PD](https://www.amazon.com/30000mah-Baseus-Portable-Charger-Charging/dp/B08JV4W4NY/) | Can power Belabox 2GB + USB Type-C 4-Port USB hub and 4 connections, lasts roughly 14 hours (Using RTMP Pipeline, No CamLink). "2GB, 2 wifi, eth0, CamLink + x3000 and around 7.5 hours max tested by MeatSnack" | PeloTom_ / b3ck / MeatSnack|
 | [Krisdonia NJF-5X 50000mAh Laptop Power Bank](https://www.amazon.com/dp/B074N1B15F) | 5/9/12/16/19/20V. Max output 5V/3A per port, all ports can be used. Outputs: USB-C, 2x USB-A, DC-out - Input: DC-in. | BVK2 / The Crane Couple |
