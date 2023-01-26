@@ -42,7 +42,7 @@ Capture cards
 
 | Capture card | Notes | Tested by |
 |--------------|-------|-----------|
-| Camlink 4K | **Currently the only officially supported capture card.** Uncompressed video up to 1080p60 or 4k30 | rationalirl, monkeybananas, and most everyone else |
+| Camlink 4K | **Currently the only officially supported capture card.** Uncompressed video up to 1080p60 or 4k30 | rationalirl, monkeybananas, BVK2, and mostly everyone else |
 | AVerMedia Live Streamer Cap 4K (BU113) | Equivalent to the Camlink 4k in performance and pricing. rationalirl: Possible issues due to it not auto-detecting resolution and framerate. Definitely don't buy if you're using a 50Hz / PAL HDMI signal | Marlow |
 | DDU Video Capture Card | The infamous $15 USB 2 capture card. Works very well for its price. _Edit by Monkeybananas:_ for testing these cards are probably fine, however the output offered is of relative low quality compared to the Camlink 4k.  Anecdotally speaking, these cards seem to have poor quality control as well. Marlow: additionally some of these don't have a cooler on the main chip and burn out, if used over extensive periods. | special programs |
 
@@ -97,7 +97,7 @@ Wifi Adapters & USB dongles
 | Device | Notes | Tested by |
 |--------|-------|-----------|
 | Intel Wireless-AC 8265 M.2 | Works great at adding a wifi connection to the 4GB Jetson (no slot for it in 2gb version), and as a useable connection for Belabox (tested on home network, and using iPhone as a hotspot). Is installed in the M.2 key E slot under the SOM (which will need to be removed to install). Bluetooth untested. Note - at time of testing the newer Intel AX200 does not work with the Jetson. | R7Goodman |
-| LINCUKOO mini 802.11AC | Included with one variant of the NVIDIA Jetson 2GB kit. I've used it extensively in client mode with good reliability. Supports AP mode, but I haven't tested it much. Note that there seems to be a driver bug preventing more than one of this model to be used at the same time, if multiple dongles are plugged in, usually only one of them will actually be able to transfer data. | rationalirl |
+| LINCUKOO mini 802.11AC | Included with one variant of the NVIDIA Jetson 2GB kit. I've used it extensively in client mode with good reliability. Supports AP mode, but I haven't tested it much. Note that there seems to be a driver bug preventing more than one of this model to be used at the same time, if multiple dongles are plugged in, usually only one of them will actually be able to transfer data. | rationalirl, BVK2 |
 | TP-Link TL-WN725N | No 5GHz band support. RTL8188EUS chipset. Not tested extensively for reliability | rationalirl |
 | TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | rationalirl |
 | EDIMax 7811Un v1 | Works out of the box, can be configured in AP mode if needed | baldpope |
@@ -107,7 +107,7 @@ Powered USB Hubs
 ------
 | Device | Notes | Tested by |
 |--------|-------|-----------|
-| [iDsonix USB 3.0 Hub, 4-Port 5V / 2A Powered](https://www.amazon.com/gp/product/B08JGPZZJ3/) | Tested with Jetson Nano 2GB, with 4 connections, works well using the RTMP pipeline, and 500mW modems. Note by MeatSnack, "Will not power Elgato 4k camlink." | Jaystreazy / MeatSnack / Marlow |
+| [iDsonix USB 3.0 Hub, 4-Port 5V / 2A Powered](https://www.amazon.com/gp/product/B08JGPZZJ3/) | Tested with Jetson Nano 2GB, with 4 connections, works well using the RTMP pipeline, and 500mW modems. Note by MeatSnack, "Will not power Elgato 4k camlink." | Jaystreazy, MeatSnack, Marlow, BVK2 |
 | [iDsonix USB 3.0 Hub, 7-Port 5V / 3A Powered](https://www.amazon.com/iDsonix-Powered-HighSpeed-Transmission-Splitter/dp/B08HSY4FDG) | Tested with Jetson Nano 2gb and 4gb with 4 modems and 2 wifi dongles. | TicanUK |
 
 USB Ethernet Dongles
