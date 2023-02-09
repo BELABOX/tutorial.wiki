@@ -16,7 +16,7 @@ Power banks
 | Krisdonia NJF-2 25000mAh 92.5Wh | Max output 5V/3A per port, all ports can be used, 2 x USB-A, 1x USB-C, 1x DC, also supports other voltages like 8.4V, 9V, 12V and more | Marlow |
 | Miady 30W PD Portable Charger 26800mAh | | rationalirl |
 | Mophie 3XL | Available refurbished for around £30 in the UK. | rationalirl |
-| RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may find them under other labels.  Those labels seem to change at times, and might include ones like:  iSmart, HenHot, evatronic. | monkeybananas |
+| RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may find them under other labels.  While unverified the following brands appear to be rebrands of RavPower:  iSmart, HenHot, evatronic, Alfox. | monkeybananas |
 | RAVPower 26800 PD Portable Charger 26800mAh 30W USB C Power Bank | 30W Power Delivery, No longer sold on Amazon | specialprograms |
 | [Riapow Powerbank 26800 mAh](https://www.amazon.de/gp/product/B08FCLJ9N1/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1) | 3.0 A USB C Fast Charging Portable Charger with LED Display, Mobile Phone Charger, 4 Outputs. Powers Belebox and NETGEAR 5G Router without issues | sir-electric |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl, monkeybananas|
