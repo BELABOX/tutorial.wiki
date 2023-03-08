@@ -101,7 +101,7 @@ Wifi Adapters & USB dongles
 | TP-Link TL-WN725N | No 5GHz band support. RTL8188EUS chipset. Not tested extensively for reliability | rationalirl |
 | TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | rationalirl |
 | EDIMax 7811Un v1 | Works out of the box, can be configured in AP mode if needed | baldpope |
-| [EDIMax 7811Un v**2**](https://www.amazon.com/dp/B08F2ZNC6J) | Works out-of-the-box. Using 2GB Nano. NOTE 3/8/23: After a week of using this, for some reason, when connected to my phone hotspot, it randomly goes out a lot more than I would like and will extremely low bitrate, so you have to disconnect the WiFi by going to the WiFi section in BelaUI and tapping on the yellow icon, then re-connect to it. | BVK2 |
+| [EDIMax 7811Un v**2**](https://www.amazon.com/dp/B08F2ZNC6J) | Works out-of-the-box. Using 2GB Nano. NOTE 3/8/23: After a week of using this, for some reason, when connected to my phone hotspot, it randomly goes out a lot more than I would like and will be extremely low bitrate, so you have to disconnect the WiFi by going to the WiFi section in BelaUI and tapping on the yellow icon, then re-connect to it. | BVK2 |
 | [EDIMax 7811UAC AC600](https://www.amazon.de/gp/product/B00JML3S66/ref=ppx_yo_dt_b_asin_title_o04_s05?ie=UTF8&th=1) | Works out of the box, can be configured in AP mode if needed. Comes with high-gain antenna and extra cable to mount it further away from electronics | sir-electric |
 
 Powered USB Hubs
