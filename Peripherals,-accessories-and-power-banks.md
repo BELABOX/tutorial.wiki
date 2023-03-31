@@ -22,7 +22,7 @@ Power banks
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one | rationalirl |
 | Insignia 80W 26,800 mAh (Model NS-PWLB80R) | | Replaisment |
 | [Iniu 22.5w 20,000 mAh](https://www.amazon.co.uk/dp/B07YPS5JC5) | Model BI-B5 as tested - Fast Charging - Output: USB-C 5v/3a - USB-A 5v/4.5a over 2 ports. Works best on USB-C. | TicanUK |
-|Charmast 26800mAh 20W PD Power Bank (https://www.amazon.co.uk/gp/product/B073FJ6Z8D/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|I've been using 2 of them for a bit, 1 for the Belabox bee and 1 for everything else. Only issue I find, maybe it's a common thing is that if you are using the USB-C PD socket you can't use the others. Power just cuts out. So hence using 2 of them. Would consider changing to a single power bank|KeiraKATANA|
+|(Charmast 26800mAh 20W PD Power Bank)[https://www.amazon.co.uk/gp/product/B073FJ6Z8D/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1]|I've been using 2 of them for a bit, 1 for the Belabox bee and 1 for everything else. Only issue I find, maybe it's a common thing is that if you are using the USB-C PD socket you can't use the others. Power just cuts out. So hence using 2 of them. Would consider changing to a single power bank|KeiraKATANA|
 
 Power cables for the Jetson Nano
 --------------------------------
