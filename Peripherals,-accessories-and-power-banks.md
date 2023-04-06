@@ -101,7 +101,7 @@ Wifi Adapters & USB dongles
 | Intel Wireless-AC 8265 M.2 | Works great at adding a wifi connection to the 4GB Jetson (no slot for it in 2gb version), and as a useable connection for Belabox (tested on home network, and using iPhone as a hotspot). Is installed in the M.2 key E slot under the SOM (which will need to be removed to install). Bluetooth untested. Note - at time of testing the newer Intel AX200 does not work with the Jetson. | R7Goodman |
 | LINCUKOO mini 802.11AC | Included with one variant of the NVIDIA Jetson 2GB kit. I've used it extensively in client mode with good reliability. Supports AP mode, but I haven't tested it much. Note that there seems to be a driver bug preventing more than one of this model to be used at the same time, if multiple dongles are plugged in, usually only one of them will actually be able to transfer data. | rationalirl, BVK2 |
 | TP-Link TL-WN725N | No 5GHz band support. RTL8188EUS chipset. Not tested extensively for reliability | rationalirl |
-| TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | rationalirl |
+| TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | rationalirl, awptimustak |
 | TP-Link Archer T3U | Not actually tested, but it should work, as it uses the same chipset as other tested cards and its USB PID is listed in the rtl8822bu driver source code | rationalirl |
 | TP-Link Archer T3U Nano | RTL8822BU chipset. Not tested extensively for reliability. It *doesn't* seem to show APs using the DFS bands. Only supported since March 23rd 2023, please update | rationalirl |
 | EDUP AC1300Mbps | RTL8822BU chipset. Not tested extensively for reliability. It *does* show APs using the DFS bands. | rationalirl |
