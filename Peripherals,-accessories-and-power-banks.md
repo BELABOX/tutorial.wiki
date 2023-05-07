@@ -76,6 +76,7 @@ Modems
 | TP-Link M7350 | USB tethering works fine. Battery must be left in. It does detect heat but doesn't usually give me issues. / KK - Use 2 connected with USB in UK and work well, agree with heat but I took the back panels off and it helps disperse heat. Can also connect to other devices over wifi at same time, like phones. | spiderfaced & KeiraKATANA |
 | TP-Link M7650 | USB tethering works fine. Battery must be left in. It does detect heat but doesn't usually give me issues. | spiderfaced |
 | ZTE MF823 | Can be cumbersome to get into IP mode. | Marlow |
+| ZTE MF833U1 aka Vodafone K5161z | Only tested the Vodafone-branded version. Fixed IP subnet: 192.168.0.0/24 with the original firmware and 192.168.6.0/24 after updating. Can be locked to 4G-only | rationalirl |
 | ZTE MF920U | Not recommended. It works via USB or WiFi, but it's one of those LTE devices with small buffers; it drops packets even under low congestion, which will make streams more likely to glitch. | rationalirl |
 | Fujisoft FSU040U | Recognized by Bela, hits every major band in Japan, Tested with Docomo, Softbank and AU | ItsGaijira |
 | Sharp SH-52A | Tested with Ethernet and USB, both works, but this device runs hot. | ItsGaijira |
