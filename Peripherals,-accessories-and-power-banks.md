@@ -14,14 +14,14 @@ Power banks
 | [Baseus 65W 30,000 mAh USB-C PD](https://www.amazon.com/30000mah-Baseus-Portable-Charger-Charging/dp/B08JV4W4NY/) | Can power Belabox 2GB + USB Type-C 4-Port USB hub and 4 connections, lasts roughly 14 hours (Using RTMP Pipeline, No CamLink). "2GB, 2 wifi, eth0, CamLink + x3000 and around 7.5 hours max tested by MeatSnack" | PeloTom_ / b3ck / MeatSnack|
 | [Krisdonia NJF-5X 50000mAh Laptop Power Bank](https://www.amazon.com/dp/B074N1B15F) | 5/9/12/16/19/20V. Max output 5V/3A per port, all ports can be used. Outputs: USB-C, 2x USB-A, DC-out - Input: DC-in. | BVK2 / The Crane Couple |
 | Krisdonia NJF-2 25000mAh 92.5Wh | Max output 5V/3A per port, all ports can be used, 2 x USB-A, 1x USB-C, 1x DC, also supports other voltages like 8.4V, 9V, 12V and more | Marlow |
-| Miady 30W PD Portable Charger 26800mAh | | rationalirl |
-| Mophie 3XL | Available refurbished for around £30 in the UK. | rationalirl |
+| Miady 30W PD Portable Charger 26800mAh | Discontinued | rationalirl |
+| Mophie 3XL | Available refurbished for around £30 in the UK. Update 2 years later: the 5V output is low under load compared to other power banks you can get now. Great for higher voltage PD setups like BELABOX BEE, but not recommended for 5V devkit setups | rationalirl |
 | RAVpower PD Pioneer 26800mAh Portable Charger (RP-PB058)| 30W Power Delivery. RAVpower was delisted from Amazon, but you may find them under other labels.  While unverified the following brands appear to be rebrands of RavPower:  iSmart, HenHot, evatronic, Alfox. | monkeybananas |
 | RAVPower 26800 PD Portable Charger 26800mAh 30W USB C Power Bank | 30W Power Delivery, No longer sold on Amazon | specialprograms |
 | [Riapow Powerbank 26800 mAh](https://www.amazon.de/gp/product/B08FCLJ9N1/ref=ppx_yo_dt_b_asin_title_o08_s00?ie=UTF8&psc=1) | 3.0 A USB C Fast Charging Portable Charger with LED Display, Mobile Phone Charger, 4 Outputs. Powers Belebox and NETGEAR 5G Router without issues | sir-electric |
 | TOPK 20000mAh 20W PD QC3.0 | Specced for 5V 3A output on all ports, tested both USB-A and USB-C. A similar non-PD/QC battery exists with 2A output limit, make sure you don't buy that one. **This is pretty much the best power bank you can buy for powering a 5V Jetson.** | rationalirl |
 | Insignia 80W 26,800 mAh (Model NS-PWLB80R) | | Replaisment |
-| [Iniu 22.5w 20,000 mAh](https://www.amazon.co.uk/dp/B07YPS5JC5) | Model BI-B5 as tested - Fast Charging - Output: USB-C 5v/3a - USB-A 5v/4.5a over 2 ports. Works best on USB-C. | TicanUK |
+| [Iniu 22.5w 20,000 mAh](https://www.amazon.co.uk/dp/B07YPS5JC5) | Model BI-B5 as tested - Fast Charging - Output: USB-C 5v/3a - USB-A 5v/4.5a over 2 ports. Works best on USB-C. rational: good 5V output over USB-C, comparable to the TOPK | TicanUK, rationalirl |
 |[Charmast 26800mAh 20W PD Power Bank](https://www.amazon.co.uk/gp/product/B073FJ6Z8D/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|I've been using 2 of them for a bit, 1 for the Belabox bee and 1 for everything else. Only issue I find, maybe it's a common thing is that if you are using the USB-C PD socket you can't use the others. Power just cuts out. So hence using 2 of them. Would consider changing to a single power bank|KeiraKATANA|
 
 Power cables for the Jetson Nano
