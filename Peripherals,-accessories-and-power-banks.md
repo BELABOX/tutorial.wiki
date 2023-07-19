@@ -131,6 +131,7 @@ HDMI/Camera Power Cables
 |-------|-------|--------|-----------|
 | [JSAUX Micro USB Cable Android Charger, (2-Pack 6.6FT)](https://www.amazon.com/gp/product/B07H91JTCD) | 1/25/23: Been using for a good 7 months now and things have been fine. | Sony HDR-AS300 | BVK2 |
 | [JSAUX 4K Micro HDMI to HDMI Cable 6.6 FT, Micro HDMI to Standard HDMI](https://www.amazon.com/gp/product/B08F4WCHJZ) | 1/25/23: Been using for a good 6 months now and things have been fine. | Sony HDR-AS300 | BVK2 |
+| [Delock High Speed HDMI Cable - HDMI Micro D Male 3D 4 K 2 m Slim Premium](https://www.amazon.com/-/en/gp/product/B01D63L4UC/ref=ox_sc_saved_title_1?smid=A719XTCRRGM00&psc=1) | Works like a charm, lightweight. | Sony HDR-AS300 | FakeStreamer_ |
 
 USB audio devices and microphones
 ------
