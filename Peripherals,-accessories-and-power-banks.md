@@ -100,16 +100,16 @@ Wifi Adapters & USB dongles
 -------
 | Device | Notes | Platform | Tested by |
 |--------|-------|----------|-----------|
-| Intel Wireless-AC 8265 M.2 | Works great at adding a wifi connection to the 4GB Jetson (no slot for it in 2gb version), and as a useable connection for Belabox (tested on home network, and using iPhone as a hotspot). Is installed in the M.2 key E slot under the SOM (which will need to be removed to install). Bluetooth untested. Note - at time of testing the newer Intel AX200 does not work with the Jetson. | Nvidia, RK3588 | R7Goodman |
-| LINCUKOO mini 802.11AC | Included with one variant of the NVIDIA Jetson 2GB kit. I've used it extensively in client mode with good reliability. Supports AP mode, but I haven't tested it much. Note that there seems to be a driver bug preventing more than one of this model to be used at the same time, if multiple dongles are plugged in, usually only one of them will actually be able to transfer data. | Nvidia, RK3588 | rationalirl, BVK2, Marlow |
-| TP-Link TL-WN725N | No 5GHz band support. RTL8188EUS chipset. Not tested extensively for reliability | Nvidia | rationalirl |
-| TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | Nvidia | rationalirl, awptimustak, monkeybananas |
-| TP-Link Archer T3U | Not actually tested, but it should work, as it uses the same chipset as other tested cards and its USB PID is listed in the rtl8822bu driver source code | Nvidia | rationalirl |
-| TP-Link Archer T3U Nano | RTL8822BU chipset. Not tested extensively for reliability. It *doesn't* seem to show APs using the DFS bands. Only supported since March 23rd 2023, please update | Nvidia | rationalirl |
-| EDUP AC1300Mbps | RTL8822BU chipset. Not tested extensively for reliability. It *does* show APs using the DFS bands. | Nvidia | rationalirl |
-| EDIMax 7811Un v1 | Works out of the box, can be configured in AP mode if needed | Nvidia | baldpope |
-| [EDIMax 7811Un v**2**](https://www.amazon.com/dp/B08F2ZNC6J) | Works out-of-the-box. Using 2GB Nano. NOTE 3/8/23: After a week of using this, for some reason, when connected to my phone hotspot, it randomly goes out a lot more than I would like and will be extremely low bitrate, so you have to disconnect the WiFi by going to the WiFi section in BelaUI and tapping on the yellow icon, then re-connect to it. | Nvidia | BVK2 |
-| [EDIMax 7811UAC AC600](https://www.amazon.de/gp/product/B00JML3S66/ref=ppx_yo_dt_b_asin_title_o04_s05?ie=UTF8&th=1) | Works out of the box, can be configured in AP mode if needed. Comes with high-gain antenna and extra cable to mount it further away from electronics | Nvidia | sir-electric |
+| Intel Wireless-AC 8265 M.2 | Works great at adding a wifi connection to the 4GB Jetson (no slot for it in 2gb version), and as a useable connection for Belabox (tested on home network, and using iPhone as a hotspot). Is installed in the M.2 key E slot under the SOM (which will need to be removed to install). Bluetooth untested. Note - at time of testing the newer Intel AX200 does not work with the Jetson. | Jetson Nano, RK3588 | R7Goodman |
+| LINCUKOO mini 802.11AC | Included with one variant of the NVIDIA Jetson 2GB kit. I've used it extensively in client mode with good reliability. Supports AP mode, but I haven't tested it much. Note that there seems to be a driver bug preventing more than one of this model to be used at the same time, if multiple dongles are plugged in, usually only one of them will actually be able to transfer data. | Jetson Nano, RK3588 | rationalirl, BVK2, Marlow |
+| TP-Link TL-WN725N | No 5GHz band support. RTL8188EUS chipset. Not tested extensively for reliability | Jetson Nano, RK3588 | rationalirl |
+| TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | Jetson Nano, RK3588 | rationalirl, awptimustak, monkeybananas |
+| TP-Link Archer T3U | Not actually tested, but it should work, as it uses the same chipset as other tested cards and its USB PID is listed in the rtl8822bu driver source code | Jetson Nano, RK3588 | rationalirl |
+| TP-Link Archer T3U Nano | RTL8822BU chipset. Not tested extensively for reliability. It *doesn't* seem to show APs using the DFS bands. Only supported since March 23rd 2023, please update | Jetson Nano, RK3588 | rationalirl |
+| EDUP AC1300Mbps | RTL8822BU chipset. Not tested extensively for reliability. It *does* show APs using the DFS bands. | Jetson Nano, RK3588 | rationalirl |
+| EDIMax 7811Un v1 | Works out of the box, can be configured in AP mode if needed | Jetson Nano | baldpope |
+| [EDIMax 7811Un v**2**](https://www.amazon.com/dp/B08F2ZNC6J) | Works out-of-the-box. Using 2GB Nano. NOTE 3/8/23: After a week of using this, for some reason, when connected to my phone hotspot, it randomly goes out a lot more than I would like and will be extremely low bitrate, so you have to disconnect the WiFi by going to the WiFi section in BelaUI and tapping on the yellow icon, then re-connect to it. | Jetson Nano | BVK2 |
+| [EDIMax 7811UAC AC600](https://www.amazon.de/gp/product/B00JML3S66/ref=ppx_yo_dt_b_asin_title_o04_s05?ie=UTF8&th=1) | Works out of the box, can be configured in AP mode if needed. Comes with high-gain antenna and extra cable to mount it further away from electronics | Jetson Nano | sir-electric |
 
 Powered USB Hubs
 ------
