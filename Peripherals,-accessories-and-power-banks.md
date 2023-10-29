@@ -68,6 +68,7 @@ Modems
 | Netgear Nighthawk M5 5G | MR5200 - Used via ethernet only | Marlow |
 | NETGEAR AC797 | Used over USB | special programs |
 | Novatel 7730L | If using via USB, set default USB mode to USB/WiFi in options, otherwise it asks for USB permission on every boot. | ANHstradamus |
+| Orbic Myra 5G Phone | Tested in the U.S. on Visible. Tethered via USB. WiFi and Ethernet work fine. Does get pretty hot, though. | BVK2 |
 | Google Pixel 3a | Tested in the US on AT&T Prepaid, Visible. Tethered via USB. WiFi and Ethernet probably work fine. Software modifications of varying complexity might be required depending on the cell carrier and plan. Possible overheating. | monkeybananas |
 | Google Pixel 3a XL | Tested in the US on AT&T Prepaid, Visible. Tethered via USB. WiFi and Ethernet probably work fine. Software modifications of varying complexity might be required depending on the cell carrier and plan. Possible overheating. | monkeybananas & BVK2 |
 | Google Pixel 4a | Tested in the US on AT&T Prepaid, Visible. Tethered via USB. WiFi and Ethernet probably work fine. Software modifications of varying complexity might be required depending on the cell carrier and plan. Possible overheating. | monkeybananas |
