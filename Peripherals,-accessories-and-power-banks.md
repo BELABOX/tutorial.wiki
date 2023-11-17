@@ -146,3 +146,9 @@ USB audio devices and microphones
 |--------|-------|-----------|
 | [DJI Mic](https://www.dji.com/mic) | Works with either USB port of the receiver. | Marlow |
 | [AnkerWork M650](https://uk.ankerwork.com/products/a3320-m650-wireless-microphone) | Works with a USB-C to USB-A plugged in to the receiver. | FakeStreamer_ |
+
+HDMI Switcher
+------
+| Device | Notes | Tested by |
+|--------|-------|-----------|
+| [Soomfon HDMI Switcher](https://www.amazon.com/dp/B0915P15YY?ref=ppx_yo2ov_dt_b_product_details&th=1) | This is a passive switcher so it does not need power. This come with the cost of non-instant switching. Takes about 2-3 seconds to switch. No notabele loss of quality(needs more testing though) | FakeStreamer_ |
