@@ -9,10 +9,6 @@ https://github.com/BELABOX/
 It's just one part of a mobile Streaming setup. You also need a Camera, Internet Connections in whatever form, and a Power Source. 
 
 
-## Wiki Table of Contents
-[Peripherals, Accessories, and Power Banks](https://github.com/BELABOX/tutorial/wiki/Peripherals,-accessories-and-power-banks)
-
-
 ## What's the required hardware?
 
 Check the [Peripherals, Accessories, and Power Banks](https://github.com/BELABOX/tutorial/wiki/Peripherals,-accessories-and-power-banks) for known good hardware. ( Community Maintained, so feel free to update )
