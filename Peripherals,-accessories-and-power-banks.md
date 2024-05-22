@@ -49,6 +49,7 @@ Capture cards
 | Camlink 4K | **Currently the only officially supported capture card.** Uncompressed video up to 1080p60 or 4k30 | rationalirl, monkeybananas, BVK2, and mostly everyone else |
 | AVerMedia Live Streamer Cap 4K (BU113) | Equivalent to the Camlink 4k in performance and pricing. rationalirl: Possible issues due to it not auto-detecting resolution and framerate. Definitely don't buy if you're using a 50Hz / PAL HDMI signal | Marlow |
 | DDU Video Capture Card | The infamous $15 USB 2 capture card. Works very well for its price. monkeybananas: for testing these cards are probably fine, however the output offered is of relatively low quality compared to the Camlink 4k. In addtion they seem to have poor quality control. Marlow: additionally some of these don't have a cooler on the main chip and burn out, if used over extensive periods. | special programs |
+| J5create JVA06 | Nice capture, that can take 2 HDMI inputs and 1 audio input and output via UVC or HDMI. It allows for switching and for Picture-in-Picture. Works on Jetson and Rockchip. | Marlow |
 
 Modems
 ------
