@@ -150,7 +150,7 @@ USB audio devices and microphones
 | Device | Notes | Tested by |
 |--------|-------|-----------|
 | [DJI Mic](https://www.dji.com/mic) | Works with either USB port of the receiver. | Marlow |
-| [AnkerWork M650](https://uk.ankerwork.com/products/a3320-m650-wireless-microphone) | Works with a USB-C to USB-A plugged in to the receiver. | FakeStreamer_ |
+| [AnkerWork M650](https://uk.ankerwork.com/products/a3320-m650-wireless-microphone) | Works with a USB-C to USB-A plugged in to the receiver. EDIT: Has some connection and desync problems. Does not happen often but when it does it could be very annoying to fix. | FakeStreamer_ |
 
 HDMI Switcher
 ------
