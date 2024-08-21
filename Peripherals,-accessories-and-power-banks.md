@@ -94,7 +94,7 @@ Modems
 | Huawei E5573C | MiFi - Micro-USB - works well on both Wifi and USB | TicanUK |
 | Huawei E5785-320 | Works well over USB. DJI Osmo 3 also works well over 5GHz Wi-Fi. | Murrito |
 | [Huawei E5885Ls-93a](https://www.conrad.fr/fr/p/huawei-e5885ls-93a-point-d-acces-wi-fi-lte-mobile-jusqu-a-32-appareils-300-mbit-s-avec-lecteur-de-carte-microsd-fonctio-1601928.html) | Works well over RJ45 + Wifi 2.4ghz. Tested with OPI5+ | VictorJaunts |
-| [Netgear AC810S](https://www.netgear.com/fr/home/mobile-wifi/hotspots/ac810/) | Works well over Wifi 2.4/5ghz + USB (activate USB connection in parametter or it will not work). Tested with OPI5+ | VictorJaunts |
+| [Netgear AC810S](https://www.netgear.com/fr/home/mobile-wifi/hotspots/ac810/) | Works well on Wifi 2.4/5ghz + USB (enable USB connection in settings or it won't work). Tested with OPI5+ | VictorJaunts |
 
 Routers 
 ------
