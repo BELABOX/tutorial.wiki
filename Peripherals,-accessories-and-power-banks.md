@@ -90,7 +90,7 @@ Modems
 | Sharp SH-52B | Recognized over USB, will not work with ethernet using a USB-C to ethernet adapter | ItsGaijira |
 | TP-Link M7200 | Works well over USB and WiFi. | Murrito |
 | Alcatel IK41VE1 | Works well over USB. | Murrito |
-| ZTE MF79U | Works well over USB and WiFi. Work partially in France Bands B1/2/5/8 (France use B7/20 for 4G) | Murrito & Meetropolis |
+| ZTE MF79U | Works well over USB and WiFi. Work partially in France Bands B1/2/5/8 (France use B7/20 for 4G). Configurable LAN subnet. | Murrito, Meetropolis, vhasi |
 | D-Link DWM-222 | Works well over USB. Ships with firmware that doesn't allow changing the LAN IP address class. You can not use more than one of those at a time. Firmware must be the latest 2.0.2eu Rev a2 | KezzKezzKezz
 | Huawei E5573C | MiFi - Micro-USB - works well on both Wifi and USB | TicanUK |
 | Huawei E5785-320 | Works well over USB. DJI Osmo 3 also works well over 5GHz Wi-Fi. | Murrito |
