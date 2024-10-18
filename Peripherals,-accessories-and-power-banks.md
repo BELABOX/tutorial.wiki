@@ -115,8 +115,13 @@ M.2 & mini PCIE modems
 | Sierra Wireless EM7455 aka Dell DW5811e | LTE Cat-6  | Yes, RK3588 & Jetson  | Global band support, but not as extensive as the others | $10 | rationalirl |
 | Quectel EC25-G                          | LTE Cat-4  | Yes, RK3588 & Jetson  | Global band support. Power draw appears to peak higher than others | $90 w/ USB adapter, housing and antennas | rationalirl |
 
-USB housings for M.2 and mini PCIE modems
+USB adapters for M.2 and mini PCIE modems
 -----------------------------------------
+| Adapter model | Modem interface | What's included | Data interface | Notes | Purchase price | Tested by |
+|---------------|-----------------|-----------------|----------------|-------|----------------|-----------|
+| [HLT NGFF(M.2) to USB 2.0(Type C) Adapter with SIM Card Slot](https://www.amazon.com/dp/B0B4CKFTLC) | M.2 | Adapter board, aluminium housing & paddle antennas | USB 2.0, type C | Linear voltage regulator. Second type C port for power | $30 | rationalirl |
+| [M.2 to USB 3.0 Adapter Riser Card with SIM Card Slot](https://www.amazon.co.uk/gp/product/B08XZL2W9Z) | M.2 | Adapter board only | USB 3.0, type A | Switch mode power supply | $10 | rationalirl |
+| [EXVIST 4G LTE Industrial Mini PCIe to USB Adapter Industrial Dongle W/SIM Card Slot](https://www.amazon.com/EXVIST-Industrial-Adapter-Compatible-Connection/dp/B08GFM9536) | mini PCIe | Adapter board, aluminium housing & stick antennas | USB 2.0, type C | Switch mode power supply | $18 | rationalirl |
 
 Wifi Adapters & USB dongles
 -------
