@@ -114,10 +114,10 @@ M.2 & mini PCIE modems
 | Fibocom L850-GL                         | LTE Cat-9 | Yes, RK3588 & Jetson  | Global band support                         | $15 | rationalirl |
 | Sierra Wireless EM7455 aka Dell DW5811e | LTE Cat-6  | Yes, RK3588 & Jetson  | Global band support, but not as extensive as the others | $10 | rationalirl |
 | Quectel EC25-G                          | LTE Cat-4  | Yes, RK3588 & Jetson  | Global band support. Power draw appears to peak higher than others | $90 w/ USB adapter, housing and antennas | rationalirl |
-| Quectel RM520N-GL (SDX62)               | 5G         | Yes, RK3588           | Full Global band support. Instable on USB 2.0 or 3.0 ports on the OP5+ with some carrier boards. Works well on the USB-C port or when using a carrier board with external/auxiliary power input. Very dependent on the SBCs power capabilities and how much current it can be supplied. | Around $150-300 USD without a carrier board depending on supplier. | SPVCEMVN |
-| Quectel RM530N-GL (SDX65 with-mmWave)               | 5G         | Yes, RK3588           | Full Global band support. Similar to RM520N-GL *see above* | Around $200-400 USD without a carrier board depending on supplier. | SPVCEMVN |
-| Quectel RM521F-GL (SDX65 no-mmWave)               | 5G         | Yes, RK3588           | Full Global band support. Similar to RM520N-GL *see above* | Discontinued, not recommended. | SPVCEMVN |
-| Quectel RM551E-GL (SDX75 with-mmWave)               | 5G         | Yes, RK3588           | Full Global band support. Similar to RM520N-GL *see above* | Around $300-700 USD depending on supplier. | SPVCEMVN |
+| Quectel RM520N-GL (SDX62)               | 5G         | Yes, RK3588, QMI Mode | Full Global band support. Instable on USB 2.0 or 3.0 ports on the OP5+ with some carrier boards. Works well on the USB-C port or when using a carrier board with external/auxiliary power input. Very dependent on the SBCs power capabilities and how much current it can be supplied. | Around $150-300 USD without a carrier board depending on supplier. | SPVCEMVN |
+| Quectel RM530N-GL (SDX65 with-mmWave)               | 5G         | Yes, RK3588, QMI Mode | Full Global band support. Similar to RM520N-GL *see above* | Around $200-400 USD without a carrier board depending on supplier. | SPVCEMVN |
+| Quectel RM521F-GL (SDX65 no-mmWave)               | 5G         | Yes, RK3588, QMI Mode | Full Global band support. Similar to RM520N-GL *see above* | Discontinued, not recommended. | SPVCEMVN |
+| Quectel RM551E-GL (SDX75 with-mmWave)               | 5G         | Yes, RK3588, QMI Mode | Full Global band support. Similar to RM520N-GL *see above* | Around $300-700 USD depending on supplier. | SPVCEMVN |
 
 USB adapters for M.2 and mini PCIE modems
 -----------------------------------------
