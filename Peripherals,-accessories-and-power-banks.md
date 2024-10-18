@@ -104,6 +104,19 @@ Routers
 | GL.iNet GL-MT300N-V2 | When it works, it works well. But modem is prone to dropping wifi signals that it's relaying to the nano. Also, connecting to the modem over wifi can be very hit & miss. Sometimes the router doesn't broadcast its own wifi signal, forcing the user to restart multiple times until it works. | specialprograms |
 | GL.iNet Puli (GL-XE300) | Up to 4G LTE, works well with RJ45 connection. Also supports WiFi, but WiFi issue with the GL-MT300N-V2 not tested (My nano has no wifi module). WiFi seems stable on mobile phone. Has built-in 5,000 mAH battery and charges by USB-C. Take note of radio module when purchasing! | TANKER_06 |
 
+M.2 & mini PCIE modems
+----------------------
+
+| Modem                                   | Type       | Working on BELABOX    | Notes                                       | Purchase price | Tested by |
+| Fibocom FM350-GL                        | 5G         | No                    | USB interface not supported by ModemManager | $60 | rationalirl |
+| Foxconn T77W968 aka Dell DW5821e        | LTE Cat-16 | Yes, RK3588 & Jetson  | Global band support. My BELABOX Bee reboot loops if this modem is connected at boot time. Works correctly if connected after it's already running. | $32 | rationalirl |
+| Fibocom L850-GL                         | LTE Cat-12 | Yes, RK3588 & Jetson  | Global band support                         | $15 | rationalirl |
+| Sierra Wireless EM7455 aka Dell DW5811e | LTE Cat-6  | Yes, RK3588 & Jetson  | Global band support, but not as extensive as the others | $10 | rationalirl |
+| Quectel EC25-G                          | LTE Cat-4  | Yes, RK3588 & Jetson  | Global band support. Power draw appears to peak higher than others | $90 w/ USB adapter, housing and antennas | rationalirl |
+
+USB housings for M.2 and mini PCIE modems
+-----------------------------------------
+
 Wifi Adapters & USB dongles
 -------
 | Device | Notes | Platform | Tested by |
