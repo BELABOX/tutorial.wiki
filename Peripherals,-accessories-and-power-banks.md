@@ -110,7 +110,7 @@ M.2 & mini PCIE modems
 | Modem                                   | Type       | Working on BELABOX    | Notes                                       | Purchase price | Tested by |
 |-----------------------------------------|------------|-----------------------|---------------------------------------------|----------------|-----------|
 | Fibocom FM350-GL                        | 5G         | No                    | USB interface not supported by ModemManager | $60 | rationalirl |
-| Foxconn T77W968 aka Dell DW5821e        | LTE Cat-16 | Yes, RK3588 & Jetson  | Global band support. My BELABOX Bee reboot loops if this modem is connected at boot time. Works correctly if connected after it's already running. | $32 | rationalirl |
+| Foxconn T77W968 aka Dell DW5821e        | LTE Cat-16 | Yes, RK3588 & Jetson  | Global band support. My BELABOX Bee reboot loops if this modem is connected at boot time. Works correctly if connected after it's already running. DW5821e-eSIM version works with physical SIM card in the carrier board (without using the eSIM). | $32 | rationalirl, vhasi |
 | Fibocom L850-GL                         | LTE Cat-9 | Yes, RK3588 & Jetson  | Global band support                         | $15 | rationalirl |
 | Sierra Wireless EM7455 aka Dell DW5811e | LTE Cat-6  | Yes, RK3588 & Jetson  | Global band support, but not as extensive as the others | $10 | rationalirl |
 | Sierra Wireless EM7565 | LTE Cat-12  | Yes, RK3588 & Jetson  | Global band support, modem used in the LiveU SoloConnect Pro V1 modems | ~$120 | Marlow |
