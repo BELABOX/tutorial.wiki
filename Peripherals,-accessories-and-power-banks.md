@@ -127,6 +127,7 @@ USB adapters for M.2 and mini PCIE modems
 | [HLT NGFF(M.2) to USB 2.0(Type C) Adapter with SIM Card Slot](https://www.amazon.com/dp/B0B4CKFTLC) | M.2 | Adapter board, aluminium housing & paddle antennas | USB 2.0, type C | Linear voltage regulator. Second type C port for power | $30 | rationalirl |
 | [M.2 to USB 3.0 Adapter Riser Card with SIM Card Slot](https://www.amazon.co.uk/gp/product/B08XZL2W9Z) | M.2 | Adapter board only | USB 3.0, type A | Switch mode power supply | $10 | rationalirl |
 | [EXVIST 4G LTE Industrial Mini PCIe to USB Adapter Industrial Dongle W/SIM Card Slot](https://www.amazon.com/EXVIST-Industrial-Adapter-Compatible-Connection/dp/B08GFM9536) | mini PCIe | Adapter board, aluminium housing & stick antennas | USB 2.0, type C | Switch mode power supply | $18 | rationalirl |
+| [KALEA-INFORMATIQUE USB Adapter for M.2 Card WWAN LTE (M2 Socket 2 SSIC-Base WWAN), with SIM Card Slot, Compatible with 3G 4G ](https://www.amazon.se/dp/B06ZYXH76M) | M.2 | Adapter board, aluminium housing, antennas | USB 2.0, Micro-USB | Also available as MiniPCIe model. | €35 | vhasi |
 
 Wifi Adapters & USB dongles
 -------
