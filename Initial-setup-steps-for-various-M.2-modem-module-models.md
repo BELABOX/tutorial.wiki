@@ -37,6 +37,8 @@ The connectors on these modems are commonly I-PEX MHF4 (a.k.a. IPEX4, IPEX-4, or
 
 # Modems
 
+These instructions are for _initial_ setup procedures (usually on delivery), and should not be required more than once for each modem.
+
 ## Dell DW5821e (a.k.a. Foxconn T77W968)
 
 ### Description
