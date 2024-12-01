@@ -14,7 +14,7 @@ After connecting, try typing AT and pressing enter. If you're properly connected
 
 ![Putty AT test](https://github.com/user-attachments/assets/f6d1186d-875e-451a-9079-ff2f82d30831)
 
-Be aware that Ctrl+V will not work for pasting into a Putty terminal, so either use Shift+Instert or mouse right click if you need to paste something.
+Be aware that Ctrl+V will not work for pasting into a Putty terminal, so either use Shift+Insert or mouse right click if you need to paste something.
 
 ### Linux
 
