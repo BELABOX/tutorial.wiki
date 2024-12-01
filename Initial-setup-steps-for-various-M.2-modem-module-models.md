@@ -1,0 +1,109 @@
+# Software and hardware required
+
+## Software
+
+### Windows
+
+* Putty
+
+Click the Serial radio button and put the AT command COM port in the Serial Line field. Speed is usually 9600.
+
+![Putty connection setup](https://github.com/user-attachments/assets/d35dc36e-62a0-48d2-9652-940f74419814)
+
+After connecting, try typing AT and pressing enter. If you're properly connected the modem should respond with OK.
+
+![Putty AT test](https://github.com/user-attachments/assets/f6d1186d-875e-451a-9079-ff2f82d30831)
+
+Be aware that Ctrl+V will not work for pasting into a Putty terminal, so either use Shift+Instert or mouse right click if you need to paste something.
+
+### Linux
+
+* Minicom, or
+* GNU screen
+
+## Hardware
+
+### USB carrier board
+
+An adapter with an M.2 B-key slot for the modem, often a SIM card slot (unless intended only for eSIM modems), and a USB connector of some sort.
+
+### Antennas
+
+Make sure your antennas are for LTE and/or 5G, and have SMA connectors (not RP-SMA as those are generally used for Wi-Fi, although some will work with modems as well). Always connect the minimum recommended number of antennas (usually Main and one Aux) to your modem before connecting it to anything that will power it on (like a PC or BELABOX), or you'll risk damaging the antenna amplifier in the modem.
+
+### Antenna connector leads
+
+The connectors on these modems are commonly I-PEX MHF4 (a.k.a. IPEX4, IPEX-4, or IPX-4) which can be a little bit tricky both to connect and disconnect, and a couple of people on the Discord server have reported either damaging the onboard connector or even ripping it from the modem PCB. Make sure to use connector leads with SMA connectors on the other (antenna) end, connect them carefully to the modem, and don't disconnect them from the modem unless absolutely necessary, to avoid risk of aforementioned damage. The connector leads are generally cheaper than ordering more modem modules, so don't move the same leads around between modems unless you're willing to take your chances.
+
+# Modems
+
+## Dell DW5821e (a.k.a. Foxconn T77W968)
+
+### Description
+
+The Dell DW5821e is a very capable Cat16 LTE modem module originally used in Dell laptops. Some initial setup steps may be required (see below) but in some cases they will work without issues as delivered.
+
+There is also an eSIM model called DW5821e-eSIM, which will work exactly like the non-eSIM model if you want to use a physical SIM card in the SIM card slot on the carrier board.
+
+### Finding the COM port on Windows
+
+Start Device Manager and open the Ports category, then use the Application Interface port for AT commands.
+
+![Device Manager -> Ports](https://github.com/user-attachments/assets/6fba7769-d7c6-4c1e-928c-80336e425510)
+
+### Useful commands
+
+* `AT` - check that the modem is awake.
+* `AT&F` - factory reset.
+* `AT^RESET` - reboot the modem. This will require reconnecting Putty since the COM port disappears and reappears.
+* `AT^NV=2497,1,"01"` - disable FTM (Field Test Mode). A lot of second-hand modules (from AliExpress et al) have FTM enabled on delivery.
+* `ATI` - modem information, including model, firmware version, IMEI, etc.
+* `AT^DEBUG?` - a lot more modem information.
+* `AT$QCCLAC` - list all available AT commands.
+
+### Initial setup procedure (lucky version)
+
+When taking delivery of a DW5821e, mount it to your carrier board of choice and make sure to connect the required antennas properly. Only the Main antenna is used for TX (upload), and only Aux1 is required for RX (download). Feel free to attach antennas to Aux2 and Aux3 for better RX performance, but it will not improve TX speeds.
+
+Also make sure you have a working SIM card in the carrier board SIM card slot, and then connect the USB port of the carrier board to the USB port of your choice on your BELABOX. If the stars are aligned in your favour the modem will pop up as a WWAN device (wwan*) in belaUI after up to a minute or two, but if it doesn't you'll need to send some AT commands.
+
+### Initial setup procedure (unlucky version)
+
+Connect the carrier board to a Windows PC, wait a minute for the device to settle, and then use Putty to connect to the modem (see above). Type (or cut and paste) the following commands into the Putty terminal window, and make sure the modem responds with `OK` after each command before sending the next command.
+
+1. `AT^NV=2497,1,"01"`
+2. `AT^RESET`
+
+![Successful AT commands](https://github.com/user-attachments/assets/f2979f5d-ce2b-492d-ab62-a75e55a495cd)
+
+If any of these commands results in `ERROR` instead of `OK`, you may need to do a factory reset first so send `AT&F`. Should that fail as well, leave the modem connected to the PC and Putty connected to the modem while you go make yourself a cup of tea, and then try again. You can also try sending the same command over and over a few times - this has proven successful for some people on the Discord server. Once you get `OK` back from the commands and the modem reboots as expected, close Putty, disconnect the carrier board from the PC, and retry the lucky setup procedure above. If it still fails, get on Discord and explain **thoroughly** what you've done, **what** doesn't work, **how** it doesn't work, and what you were expecting to happen.
+
+## Fibocom L850-GL
+
+### Description
+
+The Fibocom L850-GL is a Cat9 LTE modem originally used in Lenovo ThinkPad laptops. Some initial setup steps may be required (see below) but in some cases they will work without issues as delivered.
+
+### Finding the COM port on Windows
+
+Start Device Manager and open the Ports category, then use the modem's highest numbered COM port for AT commands.
+
+### Useful commands
+
+* `AT&F` - factory reset.
+* `AT+GTUSBMODE=7` - set the preferred USB communication mode.
+
+### Initial setup procedure (lucky version)
+
+When taking delivery of an L850-GL, mount it to your carrier board of choice and make sure to connect the required antennas properly. This modem only has two antenna connectors (Main5 and Aux6), and both are required to be connected to antenna for reasonable functionality.
+
+Also make sure you have a working SIM card in the carrier board SIM card slot, and then connect the USB port of the carrier board to the USB port of your choice on your BELABOX. The modem should pop up as a WWAN device (wwan*) in belaUI after up to a minute or two, but if it doesn't you'll need to send some AT commands.
+
+### Initial setup procedure (unlucky version)
+
+Connect the carrier board to a Windows PC, wait a minute for the device to settle, and then use Putty to connect to the modem (see above). Type (or cut and paste) the following commands into the Putty terminal window, and make sure the modem responds with `OK` after each command before sending the next command.
+
+1. `AT&F`
+2. `AT+GTUSBMODE=7`
+
+If any of these commands results in `ERROR` instead of `OK`, leave the modem connected to the PC and Putty connected to the modem while you go make yourself a cup of tea, and then try again. Once you get `OK` back from the commands, close Putty, disconnect the carrier board from the PC, and retry the lucky setup procedure above. If it still fails, get on Discord and explain **thoroughly** what you've done, **what** doesn't work, **how** it doesn't work, and what you were expecting to happen.
