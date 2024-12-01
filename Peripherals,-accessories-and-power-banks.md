@@ -26,7 +26,7 @@ Power banks
 |[Charmast 26800mAh 20W PD Power Bank](https://www.amazon.co.uk/gp/product/B073FJ6Z8D/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|I've been using 2 of them for a bit, 1 for the Belabox bee and 1 for everything else. Only issue I find, maybe it's a common thing is that if you are using the USB-C PD socket you can't use the others. Power just cuts out. So hence using 2 of them. Would consider changing to a single power bank|KeiraKATANA|
 |[ZMI PowerPack No. 20 25000mAh 210W](https://www.amazon.com/dp/B08YKKZBYQ?psc=1&ref=ppx_yo2ov_dt_b_product_details)|If you need a UPS powerbank so you can charge without losing power to the belabox here's one of the few options. I searched a long time for this and it's able to power my Rock 5A with 2 phones attached, an Osmo action 4, and a DJI Mic 2 receiver while barely getting warm. If you run low and are near an outlet or in a car plug it in and the stream will keep running while it charges. |BoostedBen|
 | [UGREEN Nexode 140W 25000mAh (ASIN B0BJQ7F16T)](https://fr.ugreen.com/products/ugreen-batterie-externe-portable-usb-c-25000-mah-145w-3-sorties-cable?variant=49524399407424)| 2xUSB-C + 1 USB-A (used with OPI5+) | VictorJaunts |
-| [Anker Prime 27650mAh Power Bank (250W)](https://a.co/d/99Fmewm)| 2xUSB-C + 1 USB-A. USB-A port renegotiates if anything is plugged into the USB-C ports. | michaely123 |
+| [Anker Prime 27650mAh Power Bank (250W)](https://a.co/d/99Fmewm)| 2x USB-C + 1x USB-A. USB-A port renegotiates if anything is plugged into the USB-C ports. | michaely123 |
 
 Power cables for the Jetson Nano
 --------------------------------
