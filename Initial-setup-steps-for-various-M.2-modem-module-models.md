@@ -41,6 +41,8 @@ These instructions are for _initial_ setup procedures (usually on delivery), and
 
 ## Dell DW5821e (a.k.a. Foxconn T77W968)
 
+Added by vhasi, edited by ...
+
 ### Description
 
 The Dell DW5821e is a very capable Cat16 LTE modem module originally used in Dell laptops. Some initial setup steps may be required (see below) but in some cases they will work without issues as delivered.
@@ -81,6 +83,8 @@ Connect the carrier board to a Windows PC, wait a minute for the device to settl
 If any of these commands results in `ERROR` instead of `OK`, you may need to do a factory reset first so send `AT&F`. Should that fail as well, leave the modem connected to the PC and Putty connected to the modem while you go make yourself a cup of tea, and then try again. You can also try sending the same command over and over a few times - this has proven successful for some people on the Discord server. Once you get `OK` back from the commands and the modem reboots as expected, close Putty, disconnect the carrier board from the PC, and retry the lucky setup procedure above. If it still fails, get on Discord and explain **thoroughly** what you've done, **what** doesn't work, **how** it doesn't work, and what you were expecting to happen.
 
 ## Fibocom L850-GL
+
+Added by vhasi, edited by ...
 
 ### Description
 
