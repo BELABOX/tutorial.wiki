@@ -113,3 +113,17 @@ Connect the carrier board to a Windows PC, wait a minute for the device to settl
 2. `AT+GTUSBMODE=7`
 
 If any of these commands results in `ERROR` instead of `OK`, leave the modem connected to the PC and Putty connected to the modem while you go make yourself a cup of tea, and then try again. Once you get `OK` back from the commands, close Putty, disconnect the carrier board from the PC, and retry the lucky setup procedure above. If it still fails, get on Discord and explain **thoroughly** what you've done, **what** doesn't work, **how** it doesn't work, and what you were expecting to happen.
+
+## Fibocom L860-GL-16
+
+Added by vhasi, edited by ...
+
+### Description
+
+The Fibocom L860-GL-16 is a Cat16 LTE modem originally used in Lenovo ThinkPad laptops.
+
+I have not personally tested this, just adding it for the link below. /vhasi
+
+### Links
+
+https://wiki.gentoo.org/wiki/Fibocom_L860-GL-16#Is_my_modem_FCC_locked.3F
