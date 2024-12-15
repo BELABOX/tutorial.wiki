@@ -49,6 +49,10 @@ The Dell DW5821e is a very capable Cat16 LTE modem module originally used in Del
 
 There is also an eSIM model called DW5821e-eSIM, which will work exactly like the non-eSIM model if you want to use a physical SIM card in the SIM card slot on the carrier board.
 
+### Firmware
+
+It's possible that there are problems with some newer firmware versions (F1.0.0.5.*), but this has not been confirmed. If your modem works and you aren't in need of any specific feature or fix in a newer firmware, do not upgrade the firmware in the modem.
+
 ### Finding the COM port on Windows
 
 Start Device Manager and open the Ports category, then use the Application Interface port for AT commands.
