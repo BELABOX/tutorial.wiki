@@ -34,8 +34,8 @@ If your modem is not recognized by your computer via the above methods it may be
 
 Congratulations! You have successfully connected to the Belabox via SSH. Belabox does not have a way to communicate directly to your modem so we will need to install it:
 
-Run `sudo apt install screen`
-Run `sudo apt install usbutils` (optional but useful for identifying and interacting with USB ports
+* Run `sudo apt install screen`
+* Run `sudo apt install usbutils` (optional but useful for identifying and interacting with USB ports
 
 Now you have all the tools necessary for dealing with your modem via Belabox. Useful commands:
 
