@@ -21,6 +21,36 @@ Be aware that Ctrl+V will not work for pasting into a Putty terminal, so either 
 * Minicom, or
 * GNU screen
 
+### Connecting to modem directly through Belabox
+
+If your modem is not recognized by your computer via the above methods it may be necessary to connect to the modem directly through Belabox. This can be done via SSH:
+
+1. Connect Belabox to the same wifi network your PC is using.
+2. Navigate to the “advanced/developer” section of the Belabox UI.
+3. Select “Start SSH”.
+4. Open Powershell (windows) or Bash (Linux) and connect to Belabox via the following command: ssh user@[belabox IP] where the belabox IP is it’s IP address on your wifi network.
+5. You may be prompted to continue without establishing the authenticity of the host. Respond with `yes`.
+6. A password will be requested. Copy/paste the password generated in the Belabox UI.
+
+Congratulations! You have successfully connected to the Belabox via SSH. Belabox does not have a way to communicate directly to your modem so we will need to install it:
+
+Run `sudo apt install screen`
+Run `sudo apt install usbutils` (optional but useful for identifying and interacting with USB ports
+
+Now you have all the tools necessary for dealing with your modem via Belabox. Useful commands:
+
+* `sudo mmcli -L` - requires the same password as before but provides a list of all modems connected and identified by Modem Manager.
+* `lsusb` - shows a list of all USB devices connected to Belabox and can be useful for ensuring the Belabox recognizes your modem.
+* `ls /dev/ttyUSB* - lists all the USB serial devices connected to Belabox and can be used to identify the appropriate serial port to communicate with your modem.
+
+![SSH Connection Example](https://github.com/FarlesBarkley/ImagesBB/blob/main/ssh.png)
+
+Now its time to talk to your Modem. Typically, windows device manager could identify which COM port is used to by the USB device to listen for AT commands but you’ll need to brute force it here by connecting to each USB serial port and running `AT`. If the port responds with `OK` it is likely the correct port. 
+
+Run `screen /dev/ttyUSB0 115200` which will open a new window for communicating with the port. 
+Send the `AT` command and check for a response of `OK`. 
+If this port doesn't work, try `USB1`, `USB2`, etc. until you find the correct serial port.
+
 ## Hardware
 
 ### USB carrier board
