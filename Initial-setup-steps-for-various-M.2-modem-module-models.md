@@ -41,7 +41,7 @@ Now you have all the tools necessary for dealing with your modem via Belabox. Us
 
 * `sudo mmcli -L` - requires the same password as before but provides a list of all modems connected and identified by Modem Manager.
 * `lsusb` - shows a list of all USB devices connected to Belabox and can be useful for ensuring the Belabox recognizes your modem.
-* `ls /dev/ttyUSB* - lists all the USB serial devices connected to Belabox and can be used to identify the appropriate serial port to communicate with your modem.
+* `ls /dev/ttyUSB*` - lists all the USB serial devices connected to Belabox and can be used to identify the appropriate serial port to communicate with your modem.
 
 ![SSH Connection Example](https://github.com/FarlesBarkley/ImagesBB/blob/main/ssh.png)
 
@@ -161,3 +161,19 @@ I have not personally tested this, just adding it for the link below. /vhasi
 ### Links
 
 https://wiki.gentoo.org/wiki/Fibocom_L860-GL-16#Is_my_modem_FCC_locked.3F
+
+
+## Fibocom FM350-GL
+
+Added by FarlesBarkley edited by ...
+
+### Description
+
+The Fibocom FM350-GL is an m.2 5G modem used by multiple laptops. It is an inexpensive 5G option but can be tricky to get working. Below are a couple AT commands that MAY help get it working:
+
+1. `AT+CFUN?` checks the functionality of the card. a response of "1" means it is fully operational. Your modem may arrive in factory test mode "5". If so, run `AT+CFUN=1` to change modes.
+2. `AT+GTESIMCFG=1,0,0` this command disables ESIM mode. The user manual states the ESIM mode may need to be disabled for certain carriers to work.
+3. `AT+GTFCCLOCKMODE?` this command checks if there is an FCC lock on. A response of "0" means no lock. Any other response means a lock exists. Try `AT+GTFCCLOCKMODE=0` to remove the lock.
+4. `AT+E5GOPT?` Certain carriers appear to have weird IPV4V6 protocols that don't work well with the modem. If the modem responds with a "7" try `AT+E5GOPT=5` or vice versa.
+
+The above have worked individually or collectively or not at all. Use at your own risk.
