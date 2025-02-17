@@ -131,6 +131,12 @@ USB adapters for M.2 and mini PCIE modems
 | [KALEA-INFORMATIQUE USB Adapter for M.2 Card WWAN LTE (M2 Socket 2 SSIC-Base WWAN), with SIM Card Slot, Compatible with 3G 4G ](https://www.amazon.se/dp/B06ZYXH76M) | M.2 | Adapter board, aluminium housing, antennas | USB 2.0, Micro-USB | Also available as MiniPCIe model. | €35 | vhasi |
 | [NGFF To USB 3.0 Adapter Card, 3G 4G WWAN LTE M.2 Interface Module](https://www.amazon.se/dp/B0BP73KFFM) | M.2 | Adapter board only | USB 3.0 | One of the cheapest M.2 carrier boards on Amazon.se | €10 | vhasi |
 
+Pi Hats for M.2 and mini PCIE modems
+------------------------------------
+| Adapter model                                                                                        | Modem interface | What's included | Data interface  | Notes | Purchase price | Tested by |
+| ---------------------------------------------------------------------------------------------------- | --------------- | --------------- | --------------- | ----- | -------------- | --------- |
+| [Raspberry Pi M.2 4G/5G & LTE HAT GSM/GPRS/EDGE For RM500/SIM8200/GM800 For Samsung ARTIK /Rock64 /Asus Tinker /Latte Panda](https://spotpear.com/index.php/shop/Raspberry-Pi-M.2-4G-5G-GSM-GPRS-EDGE.html) (Also found under various listings on Aliexpress) | M.2 (3042 & 3052 card sizes) | HAT, USB cables | USB 3.0, type C | Power supplied via GPIO header, USB type A port, and auxillary power via USB type C.<br><br>GPIO header pin compatible with Orange Pi 5 Plus, Radxa Rock 5A and 5B+. GPIO requires configuration. [Installer available](https://gist.github.com/cr08/53546199fc09623dba821dafd0f7cc2d) to run via SSH.<br><br>Custom physical mounting may be needed. | $15-$25        | Vchat20   |
+
 Wifi Adapters & USB dongles
 -------
 | Device | Notes | Platform | Tested by |
