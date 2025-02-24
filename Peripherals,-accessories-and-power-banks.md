@@ -181,17 +181,17 @@ HDMI/Camera Power Cables
 |-------|-------|--------|-----------|
 | [JSAUX Micro USB Cable Android Charger, (2-Pack 6.6FT)](https://www.amazon.com/gp/product/B07H91JTCD) | 1/25/23: Been using for a good 7 months now and things have been fine. | Sony HDR-AS300 | BVK2 |
 | [JSAUX 4K Micro HDMI to HDMI Cable 6.6 FT, Micro HDMI to Standard HDMI](https://www.amazon.com/gp/product/B08F4WCHJZ) | 1/25/23: Been using for a good 6 months now and things have been fine. | Sony HDR-AS300 | BVK2 |
-| [Delock High Speed HDMI Cable - HDMI Micro D Male 3D 4 K 2 m Slim Premium](https://www.amazon.com/-/en/gp/product/B01D63L4UC/ref=ox_sc_saved_title_1?smid=A719XTCRRGM00&psc=1) | Works like a charm, lightweight. | Sony HDR-AS300 | FakeStreamer_ |
+| [Delock High Speed HDMI Cable - HDMI Micro D Male 3D 4 K 2 m Slim Premium](https://www.amazon.com/-/en/gp/product/B01D63L4UC/ref=ox_sc_saved_title_1?smid=A719XTCRRGM00&psc=1) | Works like a charm, lightweight. | Sony HDR-AS300 | DIMENTS |
 
 USB audio devices and microphones
 ------
 | Device | Notes | Tested by |
 |--------|-------|-----------|
 | [DJI Mic](https://www.dji.com/mic) | Works with either USB port of the receiver. | Marlow |
-| [AnkerWork M650](https://uk.ankerwork.com/products/a3320-m650-wireless-microphone) | Works with a USB-C to USB-A plugged in to the receiver. EDIT: Has some connection and desync problems. Does not happen often but when it does it could be very annoying to fix. | FakeStreamer_ |
+| [AnkerWork M650](https://uk.ankerwork.com/products/a3320-m650-wireless-microphone) | Works with a USB-C to USB-A plugged in to the receiver. EDIT: Has some connection and desync problems. Does not happen often but when it does it could be very annoying to fix. | DIMENTS |
 
 HDMI Switcher
 ------
 | Device | Notes | Tested by |
 |--------|-------|-----------|
-| [Soomfon HDMI Switcher](https://www.amazon.com/dp/B0915P15YY?ref=ppx_yo2ov_dt_b_product_details&th=1) | This is a passive switcher so it does not need power. This come with the cost of non-instant switching. Takes about 2-3 seconds to switch. No notabele loss of quality(needs more testing though) | FakeStreamer_ |
+| [Soomfon HDMI Switcher](https://www.amazon.com/dp/B0915P15YY?ref=ppx_yo2ov_dt_b_product_details&th=1) | This is a passive switcher so it does not need power. This come with the cost of non-instant switching. Takes about 2-3 seconds to switch. No notabele loss of quality(needs more testing though) | DIMENTS |
