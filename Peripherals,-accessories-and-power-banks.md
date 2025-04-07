@@ -156,7 +156,7 @@ Wifi Adapters & USB dongles
 | [Orange Pi 5 Plus Wi-Fi6 + BT5.2 Module](hcg) | RTL8852BE chipset. Works out of the box, but shows up as two interfaces. Comes with external high-gain antennas. rationalirl: works, but the two wlan interfaces can only connect to 2 different networks if they run on the same WiFi channel because there's only one radio. And some operations on one interface will affect the functioning of the other one. If you use this, only ever connect or enable the hotspot on one of the interfaces, otherwise things will get confusing and unreliable. **Not recommended**  | RK3588 | rationalirl, TobbyTravel |
 | [Power ON DMG-07](https://www.amazon.de/Inter-Tech-INTERTECH-NT-POWERON-DMG-07/dp/B089WGTNWD)| I plugged it into the OPI 5+ and was ready to go. No need to install any drivers. Conntected it to my WIFI and seems good. | RK3588 | nicolaeser (ipexa) |
 | D-Link DWA-131 | RTL8192SU chipset. Works for connecting to WiFi, but NOT as a Hot-spot. | RK3588 | SoWeQ, Spillmaker |
-| Cepter CCW11 | Store-brand (Power). Apparently using Realtek Chipset. Works both to connect to WiFi and as a Hot-spot. | RK3588 | SoWeQ, Spillmaker |
+| Cepter CCW11 | Realtek 8811CU. Supports hotspot mode. More stable than the T3U Mini in hotspot mode, but slightly lower range. | Jetson Nano, RK3588 | SoWeQ, Spillmaker |
 
 
 Powered USB Hubs
