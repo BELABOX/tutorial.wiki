@@ -27,6 +27,7 @@ Power banks
 |[ZMI PowerPack No. 20 25000mAh 210W](https://www.amazon.com/dp/B08YKKZBYQ?psc=1&ref=ppx_yo2ov_dt_b_product_details)|If you need a UPS powerbank so you can charge without losing power to the belabox here's one of the few options. I searched a long time for this and it's able to power my Rock 5A with 2 phones attached, an Osmo action 4, and a DJI Mic 2 receiver while barely getting warm. If you run low and are near an outlet or in a car plug it in and the stream will keep running while it charges. |BoostedBen|
 | [UGREEN Nexode 140W 25000mAh (ASIN B0BJQ7F16T)](https://fr.ugreen.com/products/ugreen-batterie-externe-portable-usb-c-25000-mah-145w-3-sorties-cable?variant=49524399407424)| 2xUSB-C + 1 USB-A (used with OPI5+) | VictorJaunts |
 | [Anker Prime 27650mAh Power Bank (250W)](https://a.co/d/99Fmewm)| 2x USB-C + 1x USB-A. USB-A port renegotiates if anything is plugged into the USB-C ports. | michaely123 |
+| [Biltema Powerbank 20 000 mAh 24-0174](https://www.biltema.se/kontor---teknik/mobiltillbehor/powerbanks/powerbank-20-000-mah-2000054281) | Only sold at DK/FI/NO/SE car and home accessory chain Biltema. 1x USB-C in (18W; 5V/3A, 9V/2A, 12V/1,5A) and out (20W; 5V/3A, 9V/2,22A, 12V/1,67A), 2x USB Type A out (18W; 5V/3A, 9V/2A, 12V/1,5A). Seems to do passthrough charging, but all ports renegotiate when anything is plugged into another port. | vhasi |
 
 Power cables for the Jetson Nano
 --------------------------------
