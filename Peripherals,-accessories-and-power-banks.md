@@ -158,6 +158,9 @@ Wifi Adapters & USB dongles
 | [Power ON DMG-07](https://www.amazon.de/Inter-Tech-INTERTECH-NT-POWERON-DMG-07/dp/B089WGTNWD)| I plugged it into the OPI 5+ and was ready to go. No need to install any drivers. Conntected it to my WIFI and seems good. | RK3588 | nicolaeser (ipexa) |
 | D-Link DWA-131 | RTL8192SU chipset. Works for connecting to WiFi, but NOT as a Hot-spot. | RK3588 | SoWeQ, Spillmaker |
 | Cepter CCW11 | Realtek 8811CU. Supports hotspot mode. More stable than the T3U Mini in hotspot mode, but slightly lower range. | Jetson Nano, RK3588 | SoWeQ, Spillmaker |
+| TP-LINK TX50UH | YOU SHOULD NEVER BUY IT ! even if you think about building the driver yourself it won't work ! | RK3588 orange Pi 5 plus | IQD |   
+
+
 
 
 Powered USB Hubs
