@@ -71,7 +71,7 @@ These instructions are for _initial_ setup procedures (usually on delivery), and
 
 ## Dell DW5821e (a.k.a. Foxconn T77W968)
 
-Added by vhasi, edited by ...
+Added by vhasi, edited by MikeV (2025/07/28 added firmware information and upgrade process)
 
 ### Description
 
@@ -81,7 +81,7 @@ There is also an eSIM model called DW5821e-eSIM, which will work exactly like th
 
 ### Firmware
 
-It's possible that there are problems with some newer firmware versions (F1.0.0.5.*), but this has not been confirmed. If your modem works and you aren't in need of any specific feature or fix in a newer firmware, do not upgrade the firmware in the modem.
+It's possible that there are problems with some older and newer firmware versions. Firmware version F1.0.0.4.9.GC is confirmed to work with multiple users. But if your modem works and you aren't in need of any specific feature or fix in a newer firmware, do not upgrade the firmware in the modem. The firmware upgrade process is further down, as there are other things to try before determining if a firmware upgrade is required.
 
 ### Finding the COM port on Windows
 
@@ -115,6 +115,20 @@ Connect the carrier board to a Windows PC, wait a minute for the device to settl
 ![Successful AT commands](https://github.com/user-attachments/assets/f2979f5d-ce2b-492d-ab62-a75e55a495cd)
 
 If any of these commands results in `ERROR` instead of `OK`, you may need to do a factory reset first so send `AT&F`. Should that fail as well, leave the modem connected to the PC and Putty connected to the modem while you go make yourself a cup of tea, and then try again. You can also try sending the same command over and over a few times - this has proven successful for some people on the Discord server. Once you get `OK` back from the commands and the modem reboots as expected, close Putty, disconnect the carrier board from the PC, and retry the lucky setup procedure above. If it still fails, get on Discord and explain **thoroughly** what you've done, **what** doesn't work, **how** it doesn't work, and what you were expecting to happen.
+
+### Firmware Upgrade Process
+
+If your modem isn't working after trying the above commands, and has a firmware version other than F1.0.0.4.9.xx (even if it's newer), follow these steps:
+
+1. Download the drivers/firmware from Dell's website: [Dell Wireless 5821e Drivers/Firmware](https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=gkttt)
+2. In your registry, update HKLM\Hardware\Description\System\BIOS -> `SystemManufacturer` to `Dell inc.` (this registry key will reset itself on the next reboot, so no damage is being done here)
+3. With the modem visible to Windows (serial ports accessible, etc.), remove the SIM card from your carrier
+4. Install the file downloaded from Dell
+5. Reboot after it completes installing
+6. When back at your desktop, insert the SIM card into your carrier. The upgrade process should start.
+7. After this is complete, your modem should be on firmware version F1.0.0.4.9.xx if you run the `ATI` command.
+
+It should be noted that some carriers do have specific firmware versions that will be installed if their SIM card is detected. These are visible in the two letter part of the version string. For example, the AT firmware is for AT&T, the VZ firmware is for Verizon. If the firmware installed is GC, that is the generic/global firmware that should work for any SIM card. This is why the SIM card being inserted triggers the firmware process.
 
 ## Fibocom L850-GL
 
