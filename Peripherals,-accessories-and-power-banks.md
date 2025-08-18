@@ -150,6 +150,7 @@ Wifi Adapters & USB dongles
 | TP-Link Archer T2U Nano | RTL8811AU chipset. Not tested extensively for reliability | Jetson Nano, RK3588 | rationalirl, awptimustak, monkeybananas |
 | TP-Link Archer T3U | Not actually tested, but it should work, as it uses the same chipset as other tested cards and its USB PID is listed in the rtl8822bu driver source code | Jetson Nano, RK3588 | rationalirl |
 | TP-Link Archer T3U Nano | RTL8822BU chipset. Not tested extensively for reliability. It *doesn't* seem to show APs using the DFS bands. Only supported since March 23rd 2023, please update | Jetson Nano, RK3588 | rationalirl |
+| TP-Link Archer T4U | Just plug and play, only tested one 10 hour stream as AP, no problems | RK3588 | Nemoo88 |
 | EDUP AC1300Mbps | RTL8822BU chipset. Not tested extensively for reliability. It *does* show APs using the DFS bands. | Jetson Nano, RK3588 | rationalirl |
 | EDIMax 7811Un v1 | Works out of the box, can be configured in AP mode if needed | Jetson Nano | baldpope |
 | [EDIMax 7811Un v**2**](https://www.amazon.com/dp/B08F2ZNC6J) | edit 7/24 by kow: the current EW-7811Un V2 on amazon does not work out of the box on the Opi5+. Works out-of-the-box. Using 2GB Nano. NOTE 3/8/23: After a week of using this, for some reason, when connected to my phone hotspot, it randomly goes out a lot more than I would like and will be extremely low bitrate, so you have to disconnect the WiFi by going to the WiFi section in BelaUI and tapping on the yellow icon, then re-connect to it. | Jetson Nano | BVK2 |
