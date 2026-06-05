@@ -122,7 +122,7 @@ If any of these commands results in `ERROR` instead of `OK`, you may need to do 
 
 If your modem isn't working after trying the above commands, and has a firmware version other than F1.0.0.4.9.xx (even if it's newer), follow these steps:
 
-1. Download the drivers/firmware from Dell's website: [Dell Wireless 5821e Drivers/Firmware](https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=gkttt)
+1. Download the drivers/firmware from Dell's website: [Dell Wireless 5821e Drivers/Firmware](https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=gkttt). You can search for a laptop containing this modem (e.g. "latitude 7410"), and drivers for the dw5821e will be available.
 2. In your registry, update HKLM\Hardware\Description\System\BIOS -> `SystemManufacturer` to `Dell inc.` (this registry key will reset itself on the next reboot, so no damage is being done here)
 3. With the modem visible to Windows (serial ports accessible, etc.), remove the SIM card from your carrier
 4. Install the file downloaded from Dell
