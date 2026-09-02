@@ -193,3 +193,52 @@ The Fibocom FM350-GL is an m.2 5G modem used by multiple laptops. It is an inexp
 4. `AT+E5GOPT?` Certain carriers appear to have weird IPV4V6 protocols that don't work well with the modem. If the modem responds with a "7" try `AT+E5GOPT=5` or vice versa.
 
 The above have worked individually or collectively or not at all. Use at your own risk.
+
+## Dell DW5830e(-eSIM) (a.k.a. Foxconn T99W175)
+
+Added by Kinsi55 edited by ...
+
+### Initial setup procedure (lucky version)
+
+If you're lucky theres nothing to setup besides doing the Hardware mods on the Modem to enable USB mode.
+
+### Initial setup procedure (unlucky version)
+
+With the Modems that I got I was not so lucky and they just didnt show up on Belabox and didnt work on Windows. I am not completely sure about which Steps ultimately got it to work but doing all of these cannot hurt - I removed those where I know for sure they did not ultimately contribute to it working (More Details about my Battle on [Discord](https://discord.com/channels/794593673710665759/1297468557940101170/1543390096135557141))
+
+#### Updating the Firmware
+
+Assuming your Modems Firmware is not along the lines of *T99W175.??.<ins>**1.0.0.9**</ins>.??.???* (Mine was much older, 0.0.5.7) you need to update the Firmware - Even if it *is* 1.0.0.9 you might possibly need to flash the Firmware anyways! One of mine was on 1.0.0.9 by default but didnt show up regardless.
+
+As far as I can tell, these Steps *require* Windows.
+
+1. Download and install the Qualcomm Drivers for the Modem:
+	- Theres two variants of this Driver, most likely [this one works](https://www.mediafire.com/file/zxipsu66d2y5o9y/Qualcomm%252BDriver%252BSDX55.zip/file) - If it doesnt, try [this one](https://www.mediafire.com/file/2prmzfxx8gm1cte/Qualcomm%252BDriver%252BSDX55_1.zip/file)
+	- After installation, your Modem should show up in Device Manager under *Modems*
+2. Download the Firmware Selector Tool
+	- Original Source: https://dl.dell.com/FOLDER11669488M/1/Thales%20MV31-W%205G%20FW%20tool.zip
+	- Mirror: https://www.mediafire.com/file/epexbylzqzp5t90/Thales_MV31-W_5G_FW_tool.zip/file
+3. Use the Firmware Selector Tool to flash the `Generic` variant of the Firmware
+
+#### Unlocking / Configuring the Modem
+
+With your Firmware on 1.0.0.9 you could go ahead and give it a try on the Belabox - If you're lucky, thats all you had to do.
+
+If you're unlucky you need to change some configuration values.
+
+0. Getting the COM Port
+	1. Windows: If you haven't already, download & install the Driver from the Firmware updating Step above and refer to that step to get the COM Port #
+	2. Execute `modprobe usbserial`, `echo "05c6 90d5" > /sys/bus/usb-serial/drivers/generic/new_id`, `echo "05c6 9025" > /sys/bus/usb-serial/drivers/generic/new_id` - After this, assuming you dont have any other Modems connected, your AT Interface should be on `/dev/ttyUSB2`. If it isnt your Modem probably shipped with a PID different to 90d5 / 9025. Check lsusb to find your actual ID and adjust the command accordingly
+1. Connect to the COM Port of the Modem
+2. Check / adjust these configuration Values
+	1. Run `AT^CUSTOMER=0`. If it wasnt already on 0 this will disconnect you and possibly change the COM Port #. I'm not fully sure that this is needed, but it does not hurt.
+	3. Execute `AT+USBSWITCH=90D5`. If it errors its already in the correct mode, if it succeeds you will be disconnected and need to reconnect again as before.
+	2. Run `AT^QTUNER_ENABLE=0`.
+	4. Execute `at^efs="/policyman/carrier_policy.xml",0` as well as `at^efs="/policyman/policies.xml",0`
+
+After all of these, the Modem should hopefully work 👍
+
+#### Bonus Info
+
+- This modem can draw a lot of power, being plugged into the 1.45A port on my R5B+ it was *not* stable - It does however appear to be stable with the onboard Socket.
+- Theres a bunch of extra Info / Debugging Steps about this Modem on this 4PDA forum Page, a lot of the information I've taken from there - Unfortunately its a russian forum so you'll probably find yourself doing a lot of translating 😅 https://4pda.to/forum/index.php?showtopic=1086317
