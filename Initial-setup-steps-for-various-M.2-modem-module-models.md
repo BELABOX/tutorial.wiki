@@ -194,7 +194,7 @@ The Fibocom FM350-GL is an m.2 5G modem used by multiple laptops. It is an inexp
 
 The above have worked individually or collectively or not at all. Use at your own risk.
 
-## Dell DW5830e(-eSIM) (a.k.a. Foxconn T99W175)
+## Dell DW5930e(-eSIM) (a.k.a. Foxconn T99W175)
 
 Added by Kinsi55 edited by ...
 
