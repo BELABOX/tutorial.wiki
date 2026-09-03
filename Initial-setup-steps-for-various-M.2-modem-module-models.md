@@ -227,8 +227,8 @@ With your Firmware on 1.0.0.9 you could go ahead and give it a try on the Belabo
 If you're unlucky you need to change some configuration values.
 
 0. Getting the COM Port
-	1. Windows: If you haven't already, download & install the Driver from the Firmware updating Step above and refer to that step to get the COM Port #
-	2. Execute `modprobe usbserial`, `echo "05c6 90d5" > /sys/bus/usb-serial/drivers/generic/new_id`, `echo "05c6 9025" > /sys/bus/usb-serial/drivers/generic/new_id` - After this, assuming you dont have any other Modems connected, your AT Interface should be on `/dev/ttyUSB2`. If it isnt your Modem probably shipped with a PID different to 90d5 / 9025. Check lsusb to find your actual ID and adjust the command accordingly
+	- **Windows:** If you haven't already, download & install the Driver from the Firmware updating Step above and refer to that step to get the COM Port #
+	- **Linux:** Execute `modprobe usbserial`, `echo "05c6 90d5" > /sys/bus/usb-serial/drivers/generic/new_id`, `echo "05c6 9025" > /sys/bus/usb-serial/drivers/generic/new_id` - After this, assuming you dont have any other Modems connected, your AT Interface should be on `/dev/ttyUSB2`. If it isnt your Modem probably shipped with a PID different to 90d5 / 9025. Check lsusb to find your actual ID and adjust the command accordingly
 1. Connect to the COM Port of the Modem
 2. Check / adjust these configuration Values
 	1. Run `AT^CUSTOMER=0`. If it wasnt already on 0 this will disconnect you and possibly change the COM Port #. I'm not fully sure that this is needed, but it does not hurt.
